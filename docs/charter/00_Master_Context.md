@@ -1,5 +1,5 @@
 # MATHEMATICS OF CONTROLLED IGNORANCE (MCI)
-## Master Research Context — Version 1.1
+## Master Research Context — Version 1.2
 
 ### 1. Research Identity
 
@@ -106,7 +106,7 @@ Investigate whether intelligent systems can recognize the limitations of their k
 
 Expected research output:
 
-Universal Discovery Engine (UDE).
+Refutation-Triggered Hypothesis Expansion (RTHE) protocol (working name; formerly "Universal Discovery Engine", renamed per D-005 because "universal" conflicts with no-free-lunch results).
 
 These outputs are research targets rather than completed scientific achievements.
 
@@ -356,5 +356,6 @@ Open · Exploratory · Transparent · Reproducible
 
 ### Change log
 
+- v1.2 (2026-11-30): Pillar III output renamed from "Universal Discovery Engine (UDE)" to "RTHE protocol" (D-005). No other content changed.
 - v1.1 (2026-11-30): Motto reordered to the canonical sequence (Ignorance → Research → Discovery → Knowledge); see `decisions/D-009.md`. No other content changed.
 - v1.0: Initial version.

@@ -63,11 +63,11 @@ Start with [`docs/charter/01_Research_Foundation.md`](docs/charter/01_Research_F
 
 | Paper | Working title | Status |
 |---|---|---|
-| I | Mathematical Foundations of Controlled Ignorance: Bounding Undetected Mechanisms under Limited Observations | Planned (Phase 2) |
-| II | Risk-Aware Adaptive Scientific Discovery: Optimal Experimental Strategies for Reducing Epistemic Ignorance | Planned (Phase 3) |
-| III | Autonomous Scientific Discovery through Adaptive Epistemic Expansion and Risk-Aware Hypothesis Generation | Planned (Phase 4; gated on Paper I) |
+| I | Mathematical Foundations of Controlled Ignorance: Bounding Undetected Mechanisms under Limited Observations | Planned (Phase III) |
+| II | Risk-Aware Adaptive Scientific Discovery: Optimal Experimental Strategies for Reducing Epistemic Ignorance | Planned (Phase IV) |
+| III | Autonomous Scientific Discovery through Adaptive Epistemic Expansion and Risk-Aware Hypothesis Generation | Planned (Phase V; gated on Paper I) |
 
-Current phase: **Phase 0 — Foundation.** Next: systematic literature review and formalization of the first problem (P0).
+Current phase: **Phase I — Philosophical Foundation.** Next: Phase II — systematic literature review and formalization of the first problem (P0).
 
 ## Reproducibility
 

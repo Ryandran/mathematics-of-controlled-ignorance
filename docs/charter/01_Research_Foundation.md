@@ -1,10 +1,10 @@
-# MCI — Research Foundation v1.0
+# MCI — Research Foundation v1.1
 
 **Programme:** Mathematics of Controlled Ignorance (MCI)
 **Document type:** Foundational research charter (pre-peer-review, independent research)
 **Date:** 30 November 2026
 **Status:** Working document. Every claim carries a status label (§0). Nothing here is a peer-reviewed result.
-**Supersedes:** nothing. **Depends on:** `00_MCI_Master_Context` v1.0.
+**Supersedes:** v1.0 (roadmap aligned with Master Context, D-010). **Depends on:** `00_MCI_Master_Context` v1.0.
 
 ---
 
@@ -20,7 +20,7 @@
 | **[EI]** Exploratory Idea | Not yet precise enough to test |
 | **[NV]** Novelty Unassessed | Originality cannot be claimed until a systematic review is done |
 
-**No item in this document is classified as a Potential Original Contribution yet.** That label requires a completed systematic literature review (planned in §7, Phase 1).
+**No item in this document is classified as a Potential Original Contribution yet.** That label requires a completed systematic literature review (planned in §7, Phase II).
 
 ---
 
@@ -142,7 +142,7 @@ This section is the most important for honesty. For each MCI component, the clos
 - The AI Scientist pipeline automates ideation through manuscript writing and review; a peer-reviewed version is now in *Nature* (Lu et al., 2024; 2026). **[EK]**
 - **NOVA (Avestimehr, Duffy & Médard, 2026, arXiv preprint):** models AI knowledge discovery as adaptive sampling over a knowledge space; argues Good–Turing measures only local batch diversity, not undiscovered valid mass; identifies a "contamination trap" under imperfect verification. **[EK, preprint — not peer-reviewed]**
 
-**Implication:** NOVA overlaps heavily with an MCI-style "missing mass of discovery" for AI systems, and appeared only months ago. Paper III in its current framing ("Universal Discovery Engine") is in direct competition with well-resourced groups.
+**Implication:** NOVA overlaps heavily with an MCI-style "missing mass of discovery" for AI systems, and appeared only months ago. Paper III in its original framing ("Universal Discovery Engine", now renamed RTHE) is in direct competition with well-resourced groups.
 
 ---
 
@@ -158,7 +158,7 @@ This section is the most important for honesty. For each MCI component, the clos
 | "Universal Discovery Engine" | Overclaims; field crowded; "universal" contradicts the impossibility results in §1.3 |
 
 ### 5.2 Where a contribution might still exist **[NV]**
-These are *candidate gaps*, not claimed gaps. Each requires the Phase 1 SLR.
+These are *candidate gaps*, not claimed gaps. Each requires the Phase II SLR.
 
 1. **Unification gap.** The discrete theory (missing mass) and the continuous theory (optimal recovery / discrepancy) appear to live in separate literatures. A single framework of *assumption → certificate → refutation test* across both may be absent. **[OP][NV]**
 2. **One-sided testability of ignorance assumptions.** Data can refute an assumption such as "Lipschitz constant ≤ $L$" but never confirm it (§8.3). Making this asymmetry an explicit, operational part of every certificate may be under-explored. **[PH][NV]**
@@ -169,7 +169,7 @@ These are *candidate gaps*, not claimed gaps. Each requires the Phase 1 SLR.
 - Probability that candidate 1–3 turn out to be a re-packaging of known results: **substantial**. The honest-inference literature (Low; Cai & Low; Genovese & Wasserman; Giné & Nickl) already treats "what can be certified without knowing smoothness."
 - Even in that case, a **rigorous, reproducible synthesis** across these literatures, written for scientific-discovery practitioners, is a legitimate *expository* contribution. It must be labelled as such, not as a new theory.
 
-**Decision D-002:** Originality claims are frozen until the Phase 1 SLR is complete. Until then, the programme speaks only of "candidate gaps."
+**Decision D-002:** Originality claims are frozen until the Phase II SLR is complete. Until then, the programme speaks only of "candidate gaps."
 
 ---
 
@@ -202,19 +202,22 @@ Paper III (expand) ── when T_n(A) fires (Type II ignorance), search an
 ```
 Each paper consumes a precisely defined object produced by the previous one. This avoids duplication (Project Instruction §5).
 
-### 7.2 Phases
+### 7.2 Phases (aligned with Master Context §12; see D-010)
 
-| Phase | Window (indicative) | Output | Gate to next phase |
+The six phases of the Master Context are canonical. Each phase has an explicit gate.
+
+| Master phase | Scope | Main outputs | Gate to next phase |
 |---|---|---|---|
-| **0. Foundation** | now | This document; decision log; KM structure | Researcher approval |
-| **1. SLR & P0** | ~3 months | PRISMA-style scoping review of §4 literatures; formal statement of P0 (§8); EXP-001 | SLR confirms or rejects candidate gaps 1–4 |
-| **2. Paper I** | ~4–6 months | Assumption–certificate–refutation framework; propositions with proofs; synthetic validation | At least one result classified Analytically Verified **and** not found in SLR |
-| **3. Paper II** | ~6 months | Design rules that shrink certificates; comparison with BED, safe BO, IBC adaptive sampling | Paper I framework stable |
-| **4. Paper III** | ~6–9 months | Refutation-triggered expansion protocol on benchmark equation-discovery tasks | Papers I–II provide working $C_n$, $T_n$ |
+| **I. Philosophical Foundation** | Philosophy, fundamental questions, integrity rules | Master Context; this document; decision log; KM structure; manifesto (blog #1) | Researcher approval of charter and decisions |
+| **II. Literature & Mathematical Foundation** | SLR of §4 literatures; formal statement of P0 (§8); definitions and propositions | SLR protocol and report; DEF/PROP/CONJ notes; blog #3–#4 | SLR confirms or rejects candidate gaps 1–4 |
+| **III. Computational Foundation** | Reproducible experiments; audit of quarantined historical experiments; benchmark comparisons | EXP-001 onward; reproduction reports; **Paper I** | At least one result Analytically Verified **and** not found in the SLR (otherwise fallback rule) |
+| **IV. Discovery Algorithm** | Observation/design rules that shrink certificates under cost and risk | **Paper II** | Paper I framework stable |
+| **V. Autonomous Discovery** | Refutation-Triggered Hypothesis Expansion (RTHE) protocol | **Paper III** | Papers I–II provide working $C_n$ and $T_n$ |
+| **VI. Potential Original Contribution** | Assessment of whether any result is genuinely original and useful | Novelty assessment; independent replication | Independent verification by parties other than the researcher and AI systems |
 
-**Fallback rule (negative-result pathway):** If Phase 1 shows candidate gaps 1–4 are fully covered, Paper I becomes a **tutorial–synthesis paper** ("What can and cannot be certified about undiscovered mechanisms: a unified review"), and the programme re-scopes. This outcome is acceptable and will be published as such.
+**Fallback rule (negative-result pathway):** If Phase II shows candidate gaps 1–4 are fully covered, Paper I becomes a **tutorial–synthesis paper** ("What can and cannot be certified about undiscovered mechanisms: a unified review"), and the programme re-scopes. This outcome is acceptable and will be published as such.
 
-### 7.3 Proposed renamings (D-005)
+### 7.3 Renamings (D-005, accepted)
 - *Universal Discovery Engine* → **Refutation-Triggered Hypothesis Expansion (RTHE) protocol** (working name).
 - *Epistemic Risk Certificate* → keep, but always written as **assumption-conditional epistemic risk certificate**.
 
@@ -259,7 +262,7 @@ Every assumption $L<\hat L_n$ is **refuted** by the data. But no finite data set
 
 **Status: [OP]**. Sub-question P0.4 (common formulation) is the candidate unification gap of §5.2.
 
-**Conjecture C1 [MC][NV].** For each class above, the refutation test $T_n(A)$ is consistent (power $\to1$ against fixed violations as $n\to\infty$) whereas no test can achieve uniformly positive power for *confirming* $A$. Stated informally; the formal version is a Phase 1 deliverable. Likely partially or fully known in the honest-inference literature; must be checked first.
+**Conjecture C1 [MC][NV].** For each class above, the refutation test $T_n(A)$ is consistent (power $\to1$ against fixed violations as $n\to\infty$) whereas no test can achieve uniformly positive power for *confirming* $A$. Stated informally; the formal version is a Phase II deliverable. Likely partially or fully known in the honest-inference literature; must be checked first.
 
 ### 8.5 First experiment (designed, **not executed**)
 
@@ -328,21 +331,22 @@ Consequences / what would reverse it:
 | ID | Decision | Reason |
 |---|---|---|
 | D-001 | Reframe "controlled ignorance" as assumption-conditional bounds | Impossibility results (§1.3) |
-| D-002 | Freeze originality claims until Phase 1 SLR | Integrity rule 7 |
+| D-002 | Freeze originality claims until Phase II SLR | Integrity rule 7 |
 | D-003 | Adopt Kennedy–O'Hagan as the reference formalism for $f+h+\varepsilon$ | Direct precursor; avoids re-inventing |
 | D-004 | Quarantine all historical 50-stage results | No complete code/logs; reproduction not established |
-| D-005 | Rename "Universal Discovery Engine" → RTHE protocol (working) | Overclaim; contradicts no-free-lunch results |
+| D-005 | Rename "Universal Discovery Engine" → RTHE protocol (working) — **accepted** | Overclaim; contradicts no-free-lunch results |
 | D-006 | P0 (assumption–certificate–refutation) is the first problem | Supplies the objective of Paper II and the trigger of Paper III |
 | D-007 | Paper III gated on Paper I results | Crowded field (AI Scientist, NOVA); avoid premature system-building |
 | D-008 | Paper I starts with known, fixed $f$ (no calibration parameters) | Separates identifiability from certification |
 | D-009 | Canonical motto order: Ignorance → Research → Discovery → Knowledge | Follows the sequence of an inquiry (see decisions/D-009.md) |
+| D-010 | Master Context six-phase roadmap is canonical; this document maps onto it | One roadmap, no drift (see decisions/D-010.md) |
 
 ---
 
 ## 11. Immediate next steps
 
 1. **Researcher review** of §5–§8 and decisions D-001 to D-008.
-2. **SLR protocol** (Phase 1) covering: missing mass & unseen species; optimal recovery/IBC for Lipschitz/Hölder/RKHS; honest adaptive confidence sets; Bayesian calibration & discrepancy; Lipschitz-constant estimation; refutation-triggered model expansion.
+2. **SLR protocol** (Phase II) covering: missing mass & unseen species; optimal recovery/IBC for Lipschitz/Hölder/RKHS; honest adaptive confidence sets; Bayesian calibration & discrepancy; Lipschitz-constant estimation; refutation-triggered model expansion.
 3. **Formal write-up of P0** as DEF/PROP/CONJ notes.
 4. **Implement EXP-001** with full logging.
 
