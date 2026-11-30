@@ -15,13 +15,19 @@
 
 ---
 
-## About
+## About MCI
 
 Human civilization has advanced through discoveries that fundamentally transformed our understanding of reality. We have built powerful mathematical tools to describe nature, measure information and make predictions. The process of discovery itself, however, remains an open subject of scientific inquiry.
 
 Some aspects of ignorance can already be characterized mathematically. Statisticians since Good and Turing have estimated the probability of what has not yet been observed. Experimental design, uncertainty quantification and learning theory have since formalized much more. MCI asks how far this can go: **which aspects of ignorance can be bounded, under what assumptions, and how would we know when those assumptions fail?**
 
 The Mathematics of Controlled Ignorance (MCI) is an independent research initiative that explores the mathematical and computational foundations of scientific discovery. Rather than focusing only on what is already known, it studies the boundaries of existing knowledge, the mechanisms that may remain undiscovered, and the strategies through which new knowledge can emerge.
+
+## About the author
+
+Ryandra Narlan is an independent researcher with a background in engineering, computing and artificial intelligence. His doctoral research applied machine learning to civil engineering materials and analysed transport policy. He is not a mathematician by profession; MCI is his open exploration of how discovery itself works.
+
+Read the [Research Manifesto](publications/website/manifesto.md) and the [author statement](publications/website/about.md).
 
 ## Three research questions
 
