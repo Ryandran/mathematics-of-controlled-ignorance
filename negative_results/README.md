@@ -26,3 +26,4 @@ Rejected hypotheses are kept here, not deleted. Each entry states the hypothesis
 | [NR-019](NR-019.md) | With enough observers, a collective cannot detect any small anomaly if observers share noise or bias | see entry |
 | [NR-020](NR-020.md) | Complementary observers do not always detect better than redundant ones | see entry |
 | [NR-021](NR-021.md) | A union of known and complementary detectors is not generally the best monitor for unknown mechanisms | see entry |
+| [NR-022](NR-022.md) | Single-stage adaptive focus is not generally superior to balanced exploration | see entry |
