@@ -27,3 +27,4 @@ Rejected hypotheses are kept here, not deleted. Each entry states the hypothesis
 | [NR-020](NR-020.md) | Complementary observers do not always detect better than redundant ones | see entry |
 | [NR-021](NR-021.md) | A union of known and complementary detectors is not generally the best monitor for unknown mechanisms | see entry |
 | [NR-022](NR-022.md) | Single-stage adaptive focus is not generally superior to balanced exploration | see entry |
+| [NR-023](NR-023.md) | More KL divergence does not mean closer to knowability | see entry |
