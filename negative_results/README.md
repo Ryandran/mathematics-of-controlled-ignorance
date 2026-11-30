@@ -28,3 +28,4 @@ Rejected hypotheses are kept here, not deleted. Each entry states the hypothesis
 | [NR-021](NR-021.md) | A union of known and complementary detectors is not generally the best monitor for unknown mechanisms | see entry |
 | [NR-022](NR-022.md) | Single-stage adaptive focus is not generally superior to balanced exploration | see entry |
 | [NR-023](NR-023.md) | More KL divergence does not mean closer to knowability | see entry |
+| [NR-024](NR-024.md) | A systematic grid is not generally a better discovery design than random sampling | see entry |
