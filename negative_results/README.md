@@ -17,3 +17,4 @@ Rejected hypotheses are kept here, not deleted. Each entry states the hypothesis
 | [NR-010](NR-010.md) | "Measure where the fully specified laws disagree most" fails when laws contain unknown constants | see entry |
 | [NR-011](NR-011.md) | Predictive information from the past is neither necessary nor sufficient evidence of a missing state variable | see entry |
 | [NR-012](NR-012.md) | Representation dimension cannot be read from data without specifying noise, data length and criterion | see entry |
+| [NR-013](NR-013.md) | Complex (chaotic) behaviour does not make a law harder to identify; here it makes it easier | see entry |
