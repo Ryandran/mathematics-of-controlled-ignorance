@@ -23,3 +23,4 @@ Rejected hypotheses are kept here, not deleted. Each entry states the hypothesis
 | [NR-016](NR-016.md) | Information gain is not what makes adaptive identification effective here; posterior confidence does not reveal near-grammar errors | see entry |
 | [NR-017](NR-017.md) | Residual alignment does not measure discovery; data splitting is not the best validation for a fully specified search | see entry |
 | [NR-018](NR-018.md) | Adaptive two-stage contradiction search is not generally superior to a balanced design | see entry |
+| [NR-019](NR-019.md) | With enough observers, a collective cannot detect any small anomaly if observers share noise or bias | see entry |
