@@ -13,4 +13,4 @@ Nothing in this folder may be cited as evidence. An item leaves quarantine only 
 | `MCI-001/AUDIT.md` | Re-execution and methodological audit (2026-11-30), including the oracle-leakage finding. |
 | `MCI-001/baseline_check.py`, `baseline_check_output.txt` | Executed comparison with BIC, AIC and cross-validation. |
 | `MCI-002/AUDIT.md`, `mci002_checks.py`, `mci002_checks_output.txt` | Audit of the stage-2 notebook: exact re-execution, grid-alignment artifact, comparison with BIC. Includes the reconstructed notebook with the researcher's executed outputs. |
-| `MCI-003/AUDIT.md`, `mci003_checks.py`, `mci003_checks_output.txt` | Audit of the stage-3 notebook: exact re-execution, single-pass equivalence, thresholding baseline. The notebook itself is kept in the researcher's vault. |
+| `MCI-003/AUDIT.md`, `mci003_checks.py`, `mci003_checks_output.txt` | Audit of the stage-3 notebook: exact re-execution, single-pass equivalence, thresholding baseline. Includes the reconstructed notebook with the researcher's executed outputs. |
