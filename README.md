@@ -65,6 +65,8 @@ quarantine/          Historical material not yet reproduced (untrusted)
 
 Start with [`docs/charter/01_Research_Foundation.md`](docs/charter/01_Research_Foundation.md).
 
+**Research notebooks (open in Colab):** [`research-notebooks/`](research-notebooks/) — MCI-001 to MCI-004, each a complete research document with derivations, code, figures, audit and conclusions.
+
 ## Research programme
 
 | Paper | Working title | Status |

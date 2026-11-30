@@ -1,0 +1,11 @@
+"""python run.py <id> [<id> ...]  — build & execute research notebooks; print text outputs."""
+import sys, json, os, importlib, hashlib
+from common import build, text_outputs
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "research-notebooks")
+NAMES = {"001": "MCI-001_Discovery_Quality_Score.ipynb", "002": "MCI-002_Discovery_Landscape.ipynb",
+         "003": "MCI-003_Discovery_Gradient.ipynb", "004": "MCI-004_Residual_Driven_Discovery.ipynb"}
+for nid in sys.argv[1:]:
+    I = json.load(open(f"interp_{nid}.json")) if os.path.exists(f"interp_{nid}.json") else {}
+    nb = build(importlib.import_module(f"nb{nid}").cells(I), OUT, NAMES[nid])
+    txt = text_outputs(nb); open(f"out_{nid}.txt", "w").write(txt)
+    print(f"=== {nid} ({len(I)} interpretations) sha={hashlib.sha256(txt.encode()).hexdigest()[:12]}"); print(txt)
