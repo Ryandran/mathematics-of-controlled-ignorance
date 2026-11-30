@@ -23,4 +23,4 @@
 5. Do not write the result in prose; let the printed output speak.
 
 ## Applied
-Inserted on 2026-11-30 into the vault copies of MCI-007 to MCI-013. Every check re-executed without error and was "equal within floating-point tolerance". Remaining differences were version lines, plus round-off at about 1e-28 (MCI-009 table) and about 1e-14 (MCI-010 oracle error). The `quarantine/` copies remain the unmodified originals that were audited.
+Inserted on 2026-11-30 into the vault copies of MCI-007 to MCI-013 and MCI-015 (MCI-014 made no reproduction claim). Every check re-executed without error and was "equal within floating-point tolerance". Remaining differences were version lines, plus round-off at about 1e-28 (MCI-009 table) and about 1e-14 (MCI-010 oracle error). The `quarantine/` copies remain the unmodified originals that were audited.

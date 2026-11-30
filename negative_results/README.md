@@ -22,3 +22,4 @@ Rejected hypotheses are kept here, not deleted. Each entry states the hypothesis
 | [NR-015](NR-015.md) | Ranking experiments once by stand-alone gain per cost is not an adequate selection rule | see entry |
 | [NR-016](NR-016.md) | Information gain is not what makes adaptive identification effective here; posterior confidence does not reveal near-grammar errors | see entry |
 | [NR-017](NR-017.md) | Residual alignment does not measure discovery; data splitting is not the best validation for a fully specified search | see entry |
+| [NR-018](NR-018.md) | Adaptive two-stage contradiction search is not generally superior to a balanced design | see entry |
