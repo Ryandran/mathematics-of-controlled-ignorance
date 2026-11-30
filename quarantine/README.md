@@ -16,3 +16,4 @@ Nothing in this folder may be cited as evidence. An item leaves quarantine only 
 | `MCI-003/AUDIT.md`, `mci003_checks.py`, `mci003_checks_output.txt` | Audit of the stage-3 notebook: exact re-execution, single-pass equivalence, thresholding baseline. Includes the reconstructed notebook with the researcher's executed outputs. |
 | `MCI-004/` | Reconstructed stage-4 notebook (researcher's outputs) and its audit; corrected re-run in `experiments/MCI-004R`. |
 | `MCI-005/` | Reconstructed stage-5 notebook (researcher's outputs) and its audit; full research notebook in `research-notebooks/`. |
+| `MCI-006/` | Reconstructed stage-6 notebook (researcher's outputs) and its audit; full research notebook in `research-notebooks/`. |

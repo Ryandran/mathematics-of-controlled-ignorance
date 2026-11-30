@@ -3,7 +3,7 @@ import sys, json, os, importlib, hashlib
 from common import build, text_outputs
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "research-notebooks")
 NAMES = {"001": "MCI-001_Discovery_Quality_Score.ipynb", "002": "MCI-002_Discovery_Landscape.ipynb",
-         "003": "MCI-003_Discovery_Gradient.ipynb", "004": "MCI-004_Residual_Driven_Discovery.ipynb", "005": "MCI-005_Adaptive_Representation_Expansion.ipynb"}
+         "003": "MCI-003_Discovery_Gradient.ipynb", "004": "MCI-004_Residual_Driven_Discovery.ipynb", "005": "MCI-005_Adaptive_Representation_Expansion.ipynb", "006": "MCI-006_Discovery_Invariance.ipynb"}
 for nid in sys.argv[1:]:
     I = json.load(open(f"interp_{nid}.json")) if os.path.exists(f"interp_{nid}.json") else {}
     nb = build(importlib.import_module(f"nb{nid}").cells(I), OUT, NAMES[nid])

@@ -1,3 +1,16 @@
 # Negative results
 
-Rejected hypotheses are kept here, not deleted. Each entry states the hypothesis, the evidence against it (proof, counterexample, experiment or prior literature), and the date. No entries yet.
+Rejected hypotheses are kept here, not deleted. Each entry states the hypothesis, the evidence against it (proof, counterexample, experiment or prior literature), and the date.
+
+
+| ID | Rejected hypothesis | Source |
+|---|---|---|
+| [NR-001](NR-001.md) | Product score C·P·U·T without oracle information underfits | see entry |
+| [NR-002](NR-002.md) | Stage 6: result not replicated | see entry |
+| [NR-003](NR-003.md) | Stage 18: result not replicated | see entry |
+| [NR-004](NR-004.md) | Stage 29: result not replicated | see entry |
+| [NR-005](NR-005.md) | Training-data-only Discovery Quality Score underfits at moderate noise | see entry |
+| [NR-006](NR-006.md) | MCI-002 description length recovers the true family less often than BIC | see entry |
+| [NR-007](NR-007.md) | Greedy residual-driven selection does not recover structure in a collinear dictionary | see entry |
+| [NR-008](NR-008.md) | Adaptive (heredity) expansion does not beat a fixed list on a neutral distribution of truths | see entry |
+| [NR-009](NR-009.md) | Stability across environments does not by itself identify the generating mechanism | see entry |
