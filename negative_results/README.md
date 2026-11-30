@@ -21,3 +21,4 @@ Rejected hypotheses are kept here, not deleted. Each entry states the hypothesis
 | [NR-014](NR-014.md) | The information bound is not far from achievable; a same-data fit check does not detect an out-of-class law | see entry |
 | [NR-015](NR-015.md) | Ranking experiments once by stand-alone gain per cost is not an adequate selection rule | see entry |
 | [NR-016](NR-016.md) | Information gain is not what makes adaptive identification effective here; posterior confidence does not reveal near-grammar errors | see entry |
+| [NR-017](NR-017.md) | Residual alignment does not measure discovery; data splitting is not the best validation for a fully specified search | see entry |
