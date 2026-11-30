@@ -1,0 +1,11 @@
+3.13.18 2.5.3 3.0.5
+                                                         recovery_pct  median_test_rmse
+setting                              noise criterion                                   
+off-grid coefficients                0.125 BIC                  93.75               NaN
+                                           J_full (MDL)         80.25            0.1185
+                                     0.500 BIC                  82.50               NaN
+                                           J_full (MDL)         63.50            0.3176
+on-grid coefficients (as in MCI-002) 0.125 BIC                  96.25               NaN
+                                           J_full (MDL)         91.00            0.0000
+                                     0.500 BIC                  78.00               NaN
+                                           J_full (MDL)         63.00            0.2506
