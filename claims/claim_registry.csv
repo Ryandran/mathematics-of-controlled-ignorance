@@ -1,0 +1,9 @@
+claim_id,statement,status,evidence,assumptions,counterexamples_tried,date,changed_by
+CLAIM-001,Missing mass is not distribution-free learnable in relative error,Established Knowledge,Mossel & Ohannessian (2019) doi:10.3390/e21010028,discrete i.i.d. sampling,,2026-11-30,initial
+CLAIM-002,Adaptive confidence bands do not exist without restrictive assumptions,Established Knowledge,Genovese & Wasserman (2008) doi:10.1214/07-AOS500,nonparametric regression,,2026-11-30,initial
+CLAIM-003,sup|h| <= max_i(|r_i|+sigma) + L*rho_n for L-Lipschitz h with bounded noise,Analytically Verified (not new),PROP-002; McShane-Whitney extension,compact metric domain; known L; |noise|<=sigma,equal-residual case shows bound attained,2026-11-30,initial
+CLAIM-004,"Without structural restriction, the only valid certificate on sup|h| is +infinity",Analytically Verified (not new),PROP-001,no isolated points; all continuous h allowed,bump construction,2026-11-30,initial
+CLAIM-005,Lipschitz-bound assumptions are refutable but never confirmable from finite data,Analytically Verified; novelty of framing unassessed,PROP-003,bounded noise,,2026-11-30,initial
+CLAIM-006,Type II ignorance can be operationalised as the firing of a refutation test of the current structural assumption,Proposed Hypothesis,Foundation Section 5.2,,,2026-11-30,initial
+CLAIM-007,Discrete (missing-mass) and continuous (residual-mechanism) certification admit a common formulation,Open Problem,Foundation Section 8.4,,,2026-11-30,initial
+CLAIM-008,Refutation tests are consistent while no test can confirm the assumption (class-wide),Mathematical Conjecture,CONJ-001,see CONJ-001,,2026-11-30,initial

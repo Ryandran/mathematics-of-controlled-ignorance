@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use or refer to this work, please cite it as below. This is exploratory, pre-peer-review research."
+title: "Mathematics of Controlled Ignorance (MCI): The Mathematics of Scientific Discovery"
+type: software
+authors:
+  - given-names: Ryandra
+    family-names: Narlan
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD here
+repository-code: "https://github.com/Ryandran/mathematics-of-controlled-ignorance"
+url: "https://ryandranarlan.com/mci/"
+abstract: >-
+  An independent, AI-assisted research initiative exploring the mathematical and
+  computational foundations of scientific discovery: quantifying, reducing and
+  expanding beyond epistemic ignorance. Exploratory and pre-peer-review; no original
+  contribution is claimed until a systematic literature review is complete.
+keywords:
+  - scientific discovery
+  - epistemic uncertainty
+  - missing mass
+  - optimal recovery
+  - experimental design
+  - model discrepancy
+  - philosophy of science
+license: MIT
+version: "0.1.0"
+date-released: "2026-11-30"

@@ -1,0 +1,11 @@
+# EXP-001 configuration (template — not yet executed)
+experiment_id: EXP-001
+dimensions: [1, 2, 5]
+sample_sizes: [16, 64, 256, 1024]
+designs: [uniform, sobol]
+noise_bound_sigma: 0.05
+lipschitz_assumed_L: 1.0
+lipschitz_true_values: [0.5, 1.0, 2.0, 4.0]
+replications: 200
+seeds: [11, 23, 37, 41, 53]
+baselines: [gp_posterior_band, split_conformal_band]
