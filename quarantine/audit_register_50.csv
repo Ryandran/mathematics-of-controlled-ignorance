@@ -1,0 +1,51 @@
+stage,status,audit_note,original_code_available
+1,conceptual_review,Conceptual product score; not validated; weights and normalization arbitrary.,no
+2,analytic_review,MDL formulation; encoding and residual likelihood must be defined.,no
+3,conceptual_review,Projection and residual illustration; gain expectation requires a predictive distribution.,no
+4,independent_reconstruction,Simplified single-component shortlist test; original pair search and NRMSE not reproduced.,no
+5,independent_reconstruction,New residualized product dictionary; normalized residual signal makes task easier; original noise definition unavailable.,no
+6,reconstruction_with_negative_or_conflicting_result,New environment coefficients and proxy noise; both methods 100%; original advantage not replicated.,no
+7,analytic_and_numeric_check,Gaussian KL numbers match rounding; indistinguishability conditional on experiment class.,no
+8,conceptual_review,Conditional mutual information only measures predictive sufficiency relative to selected history.,no
+9,independent_reconstruction,Hankel ranks confirmed; noisy rates differ with frequencies and threshold.,no
+10,independent_reconstruction,Seven Lorenz coefficients reconstructed to reported rounding; divergence and hidden-variable RMSE not rerun.,no
+11,analytic_review,Fano bound conditional on finite uniform hypotheses and bounded information per cost; no computational cost bound.,no
+12,independent_reconstruction,New one-query experiment; generating coefficient distributions selected anew; same-size models use RSS (equivalent BIC ordering).,no
+13,independent_reconstruction,Simplified normalized one-component shortlist; original full grammar and fit metrics not reproduced.,no
+14,analytic_review,Cosine-squared improvement exact for one nonzero direction and squared loss; no truth guarantee.,no
+15,analytic_review,Finite-sample interpolation counterexample valid; maximin KL may degenerate; no empirical test.,no
+16,independent_reconstruction,"Synthetic residual averaging closely replicated, not independently trained models.",no
+17,independent_reconstruction,Orthonormal random blocks and complementary basis replicated; optimum requires a norm or cost constraint.,no
+18,reconstruction_with_negative_or_conflicting_result,New calibrated Gaussian directional test; orthogonal signal detection at null size; historical 0.15% unsupported.,no
+19,independent_reconstruction,Coordinate sampling coverage replicated; random full-space directions would have different rank behavior.,no
+20,analytic_review,Equal transcript law implies 50% Bayes error; Pinsker bound conditional on uniform KL limit.,no
+21,independent_reconstruction,Monte Carlo and analytic circular coverage replicated; perfect detection assumption.,no
+22,independent_reconstruction,"Active subspace results closely replicated; gradients directly accessible; 600 new trials, not 800.",no
+23,independent_reconstruction,Optimal allocations match to rounding; objective hypothetical.,no
+24,conceptual_review,Expected utility example arithmetic correct; probabilities and benefits hypothetical.,no
+25,independent_reconstruction,"Logistic extrapolation benefit replicated, magnitude differs; correct structure supplied.",no
+26,conceptual_review,ODE family and MDL proposal; no validated universal structural basis.,no
+27,independent_reconstruction,Bilinear reconstruction replicated; coefficients and noise generated anew.,no
+28,independent_reconstruction,Forward BIC on coefficient data replicated; skips raw observation fitting; not exact experiment.,no
+29,reconstruction_with_negative_or_conflicting_result,Latent SVD replicated; at sigma .5 worse than mean baseline in new run.,no
+30,independent_reconstruction,"Invariant classification replicated; orthogonal transforms only, selected new spectra.",no
+31,independent_reconstruction,Nonlinear fingerprints replicated; new transform distribution and finite difference step.,no
+32,analytic_review,Identity versus Jordan block counterexample valid.,no
+33,analytic_review,Equivalence class valid for specified group action; canonical form not always computable.,no
+34,analytic_review,Oscillator equivalence depends on time rescaling.,no
+35,analytic_review,Mathematical equivalence does not imply physical causal equivalence.,no
+36,conceptual_review,Conceptual architecture only.,no
+37,conceptual_review,Minimax risk requires specified detectable alternative class and false-alarm control.,no
+38,analytic_review,"Circular minimax proof valid for closed interval perfect hit, fixed width and randomized phase.",no
+39,analytic_review,Adaptivity cannot beat coverage on all-negative branch in binary perfect-hit model.,no
+40,independent_reconstruction,New Monte Carlo matches analytic coverage trends; historical seed unavailable.,no
+41,conceptual_review,Conceptual certificate proposal.,no
+42,analytic_and_numeric_check,Lipschitz bound sharp; numerical extremal check performed; not a novel theorem.,no
+43,analytic_review,"Interactive formula is analytic, not an independent experiment.",no
+44,analytic_review,Without regularity bound no finite uniform amplitude bound from finite point samples.,no
+45,analytic_review,Farthest-point heuristic; not always globally optimal.,no
+46,conceptual_review,UDE architecture not implemented.,no
+47,conceptual_review,"Objective uncalibrated, terms not comparable without units or weights.",no
+48,conceptual_review,Historical literature claims not audited bibliographically in this computational audit.,no
+49,conceptual_review,Minimax objective not solved; class and utility unspecified.,no
+50,conceptual_review,"Synthesis, not independent experimental result.",no

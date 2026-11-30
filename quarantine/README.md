@@ -3,3 +3,12 @@
 Historical material from the initial 50-stage AI-assisted exploration. **Untrusted.** Source code and execution logs are not available for all experiments, and exact reproduction has not been established ([D-004](../decisions/D-004.md)).
 
 Nothing in this folder may be cited as evidence. An item leaves quarantine only after reproduction with committed code, configuration and raw outputs.
+
+## Contents
+
+| File | What it is |
+|---|---|
+| `audit_register_50.csv` | Researcher's audit register of the 50 historical stages (status and note per stage). No original code is available for any stage. Stages 6, 18 and 29 report negative or conflicting results. |
+| `MCI-001/MCI_001_Universal_Discovery_Principle.ipynb` | Reconstructed notebook for stage 1 (not original historical code), with the researcher's executed outputs. |
+| `MCI-001/AUDIT.md` | Re-execution and methodological audit (2026-11-30), including the oracle-leakage finding. |
+| `MCI-001/baseline_check.py`, `baseline_check_output.txt` | Executed comparison with BIC, AIC and cross-validation. |
