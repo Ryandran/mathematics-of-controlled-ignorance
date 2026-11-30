@@ -4,7 +4,7 @@
 **Document type:** Foundational research charter (pre-peer-review, independent research)
 **Date:** 30 November 2026
 **Status:** Working document. Every claim carries a status label (§0). Nothing here is a peer-reviewed result.
-**Supersedes:** v1.0 (roadmap aligned with Master Context, D-010). **Depends on:** `00_MCI_Master_Context` v1.0.
+**Supersedes:** v1.0 (roadmap aligned with Master Context, D-010). **Depends on:** `00_MCI_Master_Context` v1.2.
 
 ---
 
