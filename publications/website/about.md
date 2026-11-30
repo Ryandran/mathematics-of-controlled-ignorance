@@ -2,7 +2,7 @@
 
 I am not a mathematician by profession, but I believe that curiosity should not be confined by disciplinary boundaries.
 
-Throughout my journey in engineering, research, computing, and artificial intelligence, I have become increasingly fascinated not only by what humanity knows, but also by how humanity discovers what it does not yet know.
+Throughout my journey in engineering, research, computing, and artificial intelligence, I have become increasingly fascinated not only by what humanity knows, but also by how humanity discovers what it does not yet know. My doctoral research applied machine learning to civil engineering materials and analysed transport policy.
 
 The Mathematics of Controlled Ignorance is my independent exploration of that question.
 
