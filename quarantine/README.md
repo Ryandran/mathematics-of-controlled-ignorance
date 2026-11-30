@@ -18,3 +18,4 @@ Nothing in this folder may be cited as evidence. An item leaves quarantine only 
 | `MCI-005/` | Reconstructed stage-5 notebook (researcher's outputs) and its audit; full research notebook in `research-notebooks/`. |
 | `MCI-006/` | Reconstructed stage-6 notebook (researcher's outputs) and its audit; full research notebook in `research-notebooks/`. |
 | `MCI-007/` | Reconstructed stage-7 notebook (researcher's outputs) and its audit; full research notebook in `research-notebooks/`. |
+| `MCI-008/` | Reconstructed stage-8 notebook (researcher's outputs) and its audit; full research notebook in `research-notebooks/`. |

@@ -15,3 +15,4 @@ Rejected hypotheses are kept here, not deleted. Each entry states the hypothesis
 | [NR-008](NR-008.md) | Adaptive (heredity) expansion does not beat a fixed list on a neutral distribution of truths | see entry |
 | [NR-009](NR-009.md) | Stability across environments does not by itself identify the generating mechanism | see entry |
 | [NR-010](NR-010.md) | "Measure where the fully specified laws disagree most" fails when laws contain unknown constants | see entry |
+| [NR-011](NR-011.md) | Predictive information from the past is neither necessary nor sufficient evidence of a missing state variable | see entry |
