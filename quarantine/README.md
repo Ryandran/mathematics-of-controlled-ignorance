@@ -22,3 +22,5 @@ Nothing in this folder may be cited as evidence. An item leaves quarantine only 
 | `MCI-009/` | Reconstructed stage-9 notebook (researcher's outputs) and its audit; full research notebook in `research-notebooks/`. |
 | `MCI-010/` | Reconstructed stage-10 notebook (researcher's outputs) and its audit; full research notebook in `research-notebooks/`. |
 | `MCI-011/` | Reconstructed stage-11 notebook (researcher's outputs) and its audit; full research notebook in `research-notebooks/`. |
+
+**Note (D-012).** The notebooks archived here are the unmodified originals that were audited. On 2026-11-30 the researcher's vault copies of MCI-007 to MCI-011 were updated: their text-only reproduction statements were replaced with a computed check cell (`tools/verify-previous/`).

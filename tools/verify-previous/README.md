@@ -1,0 +1,26 @@
+# Reproduction-check cell for MCI notebooks (decision D-012)
+
+`verify_previous_cell.py` is a **notebook cell template**. It replaces text-only statements such as "Output stream identik: True" with a check that is actually computed.
+
+## What the cell does
+1. **Finds the previous notebook.** It looks for it in the same folder; if absent (e.g. in Colab), it downloads the archived copy from `quarantine/` on GitHub.
+2. **Re-executes it** in a fresh kernel (`nbclient`), and installs `nbformat`/`nbclient` if missing.
+3. **Compares the output text.** It compares the printed text and plain-text tables of the re-run with the outputs stored in the file. Figures are not compared.
+4. **Reports three verdicts:**
+   - identical, all lines;
+   - identical except environment/version-report lines (lines with two or more `x.y.z` tokens);
+   - equal within floating-point tolerance (≤ 1e-12 + 1e-6·|value|).
+
+   It also lists up to 20 differing lines, and prints the environment it ran in.
+
+**Recursion guard.** A nested re-run skips its own check (environment variable `MCI_NESTED_CHECK`). Cells tagged `mci-reproduction-check` are excluded from the comparison.
+
+## How to use it in a new notebook MCI-0XX
+1. Copy the file's contents into a code cell near the top of the notebook.
+2. Replace `__PREVIOUS__` with the previous notebook's file name (e.g. `MCI_011_Information_Theoretic_Lower_Bound.ipynb`).
+3. Replace `__QDIR__` with its quarantine folder (e.g. `MCI-011`).
+4. Add the cell tag `mci-reproduction-check` (Colab: *View → Cell tags*; or edit the notebook metadata).
+5. Do not write the result in prose; let the printed output speak.
+
+## Applied
+Inserted on 2026-11-30 into the vault copies of MCI-007 to MCI-011. Every check re-executed without error and was "equal within floating-point tolerance". Remaining differences were version lines, plus round-off at about 1e-28 (MCI-009 table) and about 1e-14 (MCI-010 oracle error). The `quarantine/` copies remain the unmodified originals that were audited.

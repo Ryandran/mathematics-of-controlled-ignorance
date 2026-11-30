@@ -219,7 +219,7 @@ interp("CE", I),
 M(r"""
 ## 8. Scientific audit and limitations
 
-**Reproduction.** An independent re-run of the original file (Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, pandas 3.0.5; original NumPy 2.3.5, SciPy 1.17.0, pandas 2.2.3) matched every printed value exactly except the version line. Part A reproduces it here.
+**Reproduction.** An independent re-run of the original file (Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, pandas 3.0.5; original NumPy 2.3.5, SciPy 1.17.0, pandas 2.2.3) matched every printed value exactly except the version line. The displayed AR-error table also differs in floating-point round-off for its noise-free entries, which are about 10⁻²⁸ to 10⁻³⁰, i.e. numerically zero; this was found by the computed check of decision D-012. Part A reproduces it here.
 
 **Strengths of the original.**
 - It correctly identifies the theory as established and cites Ho and Kalman (1966) and Ljung (1999).

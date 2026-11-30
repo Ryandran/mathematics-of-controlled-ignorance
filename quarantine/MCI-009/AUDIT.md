@@ -5,7 +5,7 @@
 - **Full research notebook with corrected experiments:** `research-notebooks/MCI-009_Minimum_Predictive_Representation_Dimension.ipynb`
 
 ## 1. Exact re-execution
-Re-run with Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, pandas 3.0.5 (original NumPy 2.3.5, SciPy 1.17.0, pandas 2.2.3), seed 9. **All printed outputs match exactly** except the version line.
+Re-run with Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, pandas 3.0.5 (original NumPy 2.3.5, SciPy 1.17.0, pandas 2.2.3), seed 9. **All printed (stream) outputs match exactly** except the version line. *Correction 2026-11-30 (D-012 check):* the displayed AR-error table also contains noise-free values of about 10⁻²⁸ to 10⁻³⁰, which differ in round-off (e.g. 2.849956e-28 vs. 2.798735e-28). All other table entries match, and the whole output is equal within floating-point tolerance.
 
 ## 2. Strengths
 - Correctly identified as established realization theory; cites Ho & Kalman (1966) and Ljung (1999).

@@ -18,6 +18,7 @@ An experiment's results may be cited only when every item is satisfied or explic
 
 ## Reproducibility
 - [ ] Fixed seeds; library versions printed and saved.
+- [ ] Any statement that a previous notebook reproduces is backed by the computed check cell (`tools/verify-previous/`, D-012), never by prose alone.
 - [ ] Ties are broken by an explicit, documented rule.
 - [ ] Raw per-trial results saved to `raw_results/`; figures saved to files.
 - [ ] A REPORT states the hypothesis, the result, its classification and limitations.
