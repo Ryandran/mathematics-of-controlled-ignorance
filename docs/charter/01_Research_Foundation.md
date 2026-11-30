@@ -335,6 +335,7 @@ Consequences / what would reverse it:
 | D-006 | P0 (assumption–certificate–refutation) is the first problem | Supplies the objective of Paper II and the trigger of Paper III |
 | D-007 | Paper III gated on Paper I results | Crowded field (AI Scientist, NOVA); avoid premature system-building |
 | D-008 | Paper I starts with known, fixed $f$ (no calibration parameters) | Separates identifiability from certification |
+| D-009 | Canonical motto order: Ignorance → Research → Discovery → Knowledge | Follows the sequence of an inquiry (see decisions/D-009.md) |
 
 ---
 
