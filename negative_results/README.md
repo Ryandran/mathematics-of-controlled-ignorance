@@ -39,3 +39,4 @@ Rejected hypotheses are kept here, not deleted. Each entry states the hypothesis
 | [NR-032](NR-032.md) | A scree-ratio rank and PCA projection do not reliably reveal the latent structure of a law family | see entry |
 | [NR-033](NR-033.md) | Exact similarity invariants are not reliable fingerprints for recognising equivalent laws from noisy data | see entry |
 | [NR-034](NR-034.md) | Local equilibrium fingerprints do not identify nonlinear laws, and their measurement must be designed for the decision | see entry |
+| [NR-035](NR-035.md) | Refined exact invariants do not by themselves give a reliable structural-equivalence test for noisy laws | see entry |
