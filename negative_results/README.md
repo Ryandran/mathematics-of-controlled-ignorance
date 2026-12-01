@@ -43,3 +43,4 @@ Rejected hypotheses are kept here, not deleted. Each entry states the hypothesis
 | [NR-036](NR-036.md) | Canonical keys do not compress a law library by ~99% without loss or merging | see entry |
 | [NR-037](NR-037.md) | A time-scale-invariant key does not recognise structural classes robustly under noise | see entry |
 | [NR-038](NR-038.md) | Mechanism-selective interventions do not by themselves identify the mechanism of an observed law | see entry |
+| [NR-039](NR-039.md) | A context-indexed knowledge library with a validation gate does not reliably reduce transfer risk | see entry |
