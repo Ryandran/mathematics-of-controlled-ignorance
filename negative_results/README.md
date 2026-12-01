@@ -46,3 +46,4 @@ Rejected hypotheses are kept here, not deleted. Each entry states the hypothesis
 | [NR-039](NR-039.md) | A context-indexed knowledge library with a validation gate does not reliably reduce transfer risk | see entry |
 | [NR-040](NR-040.md) | A budget certificate for a fixed detector does not control the probability of missing a mechanism in general | see entry |
 | [NR-041](NR-041.md) | The randomly shifted grid is not a generally minimax-optimal discovery design | see entry |
+| [NR-042](NR-042.md) | Adaptivity is not generally useless without a reliable clue | see entry |
