@@ -1,0 +1,260 @@
+[
+ {
+  "seed_title": "The optimal recovery of smooth functions",
+  "author": "Micchelli",
+  "rid": "W2047942408",
+  "doi": "https://doi.org/10.1007/bf01395972",
+  "title": "The optimal recovery of smooth functions",
+  "year": 1976,
+  "type": "article",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "seed_title": "A survey of optimal recovery",
+  "author": "Micchelli",
+  "rid": "W1543241987",
+  "doi": "https://doi.org/10.1007/978-1-4684-2388-4_1",
+  "title": "A Survey of Optimal Recovery",
+  "year": 1977,
+  "type": "book-chapter",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "seed_title": "Information-based complexity",
+  "author": "Traub",
+  "rid": "W2032959789",
+  "doi": "https://doi.org/10.1109/cdc.1984.272339",
+  "title": "When is nonadaptive information as powerful as adaptive information?",
+  "year": 1984,
+  "type": "conference-paper",
+  "note": "seed replaced: the 1988 monograph has no resolvable DOI",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "seed_title": "Optimal estimation theory for dynamic systems with set membership uncertainty",
+  "author": "Milanese",
+  "rid": "W1896002532",
+  "doi": "https://doi.org/10.1016/0005-1098(91)90134-n",
+  "title": "Optimal estimation theory for dynamic systems with set membership uncertainty",
+  "year": 1991,
+  "type": "article",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "seed_title": "Minimax models in the theory of numerical methods",
+  "author": "Sukharev",
+  "rid": "W285472548",
+  "doi": "https://doi.org/10.1007/978-94-011-2759-2",
+  "title": "Minimax Models in the Theory of Numerical Methods",
+  "year": 1992,
+  "type": "book",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "seed_title": "The theory of search games and rendezvous",
+  "author": "Alpern",
+  "rid": "W1501957312",
+  "doi": "https://doi.org/10.1007/b100809",
+  "title": "The Theory of Search Games and Rendezvous",
+  "year": 2003,
+  "type": "book",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "seed_title": "On nonparametric confidence intervals",
+  "author": "Low",
+  "rid": "W2034215483",
+  "doi": "https://doi.org/10.1214/aos/1030741084",
+  "title": "On nonparametric confidence intervals",
+  "year": 1997,
+  "type": "article",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "seed_title": "Demonstrating freedom from disease using multiple complex data sources",
+  "author": "Martin",
+  "rid": "W2222155463",
+  "doi": "https://doi.org/10.1016/j.prevetmed.2006.09.008",
+  "title": "Demonstrating freedom from disease using multiple complex data sources",
+  "year": 2007,
+  "type": "article",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "seed_title": "Distribution-free, risk-controlling prediction sets",
+  "author": "Bates",
+  "rid": "W3118640283",
+  "doi": "https://doi.org/10.1145/3478535",
+  "title": "Distribution-free, Risk-controlling Prediction Sets",
+  "year": 2021,
+  "type": "article",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "seed_title": "Learn then test: Calibrating predictive algorithms to achieve risk control",
+  "author": "Angelopoulos",
+  "rid": "W4410803261",
+  "doi": "https://doi.org/10.1214/24-aoas1998",
+  "title": "Learn then test: Calibrating predictive algorithms to achieve risk control",
+  "year": 2025,
+  "type": "article",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "seed_title": "Bayesian calibration of computer models",
+  "author": "Kennedy",
+  "rid": "W1973333099",
+  "doi": "https://doi.org/10.1111/1467-9868.00294",
+  "title": "Bayesian Calibration of Computer Models",
+  "year": 2001,
+  "type": "article",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "seed_title": "Info-gap decision theory",
+  "author": "Ben-Haim",
+  "rid": "W609333003",
+  "doi": "",
+  "title": "Info-Gap Decision Theory: Decisions Under Severe Uncertainty",
+  "year": 2006,
+  "type": "other",
+  "note": "resolved by DOI/ID",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "seed_title": "Estimation of the Lipschitz constant of a function",
+  "author": "Wood",
+  "rid": "W2052725501",
+  "doi": "https://doi.org/10.1007/bf00229304",
+  "title": "Estimation of the Lipschitz constant of a function",
+  "year": 1996,
+  "type": "article",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "seed_title": "Practical and rigorous uncertainty bounds for Gaussian process regression",
+  "author": "Fiedler",
+  "rid": "W3157949100",
+  "doi": "https://doi.org/10.1609/aaai.v35i8.16912",
+  "title": "Practical and Rigorous Uncertainty Bounds for Gaussian Process Regression",
+  "year": 2021,
+  "type": "conference-paper",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "seed_title": "Misspecified Gaussian process bandit optimization",
+  "author": "Bogunovic",
+  "rid": "W3212710183",
+  "doi": "https://doi.org/10.48550/arxiv.2111.05008",
+  "title": "Misspecified Gaussian Process Bandit Optimization",
+  "year": 2021,
+  "type": "conference-paper",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "seed_title": "Convergence guarantees for Gaussian process means with misspecified likelihoods and smoothness",
+  "author": "Wynne",
+  "rid": "W3035032733",
+  "doi": "https://doi.org/10.48550/arxiv.2001.10818",
+  "title": "Convergence Guarantees for Gaussian Process Means With Misspecified Likelihoods and Smoothness",
+  "year": 2020,
+  "type": "article",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "seed_title": "Gaussian processes and kernel methods: A review on connections and equivalences",
+  "author": "Kanagawa",
+  "rid": "W2880842812",
+  "doi": "https://doi.org/10.48550/arxiv.1807.02582",
+  "title": "Gaussian Processes and Kernel Methods: A Review on Connections and Equivalences",
+  "year": 2018,
+  "type": "preprint",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "seed_title": "Noisy information and computational complexity",
+  "author": "Plaskota",
+  "rid": "W1505043854",
+  "doi": "https://doi.org/10.1017/cbo9780511600814",
+  "title": "Noisy Information and Computational Complexity",
+  "year": 1996,
+  "type": "book",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "seed_title": "Testing statistical hypotheses when the null hypothesis is a union",
+  "author": "Berger",
+  "rid": "W2093012377",
+  "doi": "https://doi.org/10.1080/00401706.1982.10487790",
+  "title": "Multiparameter Hypothesis Testing and Acceptance Sampling",
+  "year": 1982,
+  "type": "article",
+  "note": "resolved by DOI/ID",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "seed_title": "Time-uniform, nonparametric, nonasymptotic confidence sequences",
+  "author": "Howard",
+  "rid": "W3030671780",
+  "doi": "https://doi.org/10.1214/20-aos1991",
+  "title": "Time-uniform, nonparametric, nonasymptotic confidence sequences",
+  "year": 2021,
+  "type": "article",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "seed_title": "A Lipschitz Matrix for Parameter Reduction in Computational Science",
+  "author": "Hokanson",
+  "rid": "W3093462384",
+  "doi": "https://doi.org/10.1137/20m1364850",
+  "title": "A Lipschitz Matrix for Parameter Reduction in Computational Science",
+  "year": 2021,
+  "type": "",
+  "note": "identified by web search during full-text assessment (K3/K5 citation chasing)",
+  "route": "web search / citation chasing"
+ },
+ {
+  "seed_title": "Geometric games and their applications",
+  "author": "Ruckle",
+  "rid": "W657644399",
+  "doi": "",
+  "title": "Geometric games and their applications",
+  "year": 1983,
+  "type": "",
+  "note": "identified by web search during full-text assessment (K3/K5 citation chasing)",
+  "route": "web search / citation chasing"
+ },
+ {
+  "seed_title": "The Effectiveness of Subsurface Testing: A Simulation Approach",
+  "author": "Kintigh",
+  "rid": "W2314201507",
+  "doi": "https://doi.org/10.2307/281113",
+  "title": "The Effectiveness of Subsurface Testing: A Simulation Approach",
+  "year": 1988,
+  "type": "",
+  "note": "identified by web search during full-text assessment (K3/K5 citation chasing)",
+  "route": "web search / citation chasing"
+ },
+ {
+  "seed_title": "Measuring the probability of patch detection for four spatial sampling designs",
+  "author": "Barry",
+  "rid": "W2023535132",
+  "doi": "https://doi.org/10.1080/0266476930000081",
+  "title": "Measuring the probability of patch detection for four spatial sampling designs",
+  "year": 1993,
+  "type": "",
+  "note": "identified by web search during full-text assessment (K3/K5 citation chasing)",
+  "route": "web search / citation chasing"
+ },
+ {
+  "seed_title": "Probability Tables for Locating Elliptical Underground Masses with a Rectangular Grid",
+  "author": "Savinskii",
+  "rid": "W2502167377",
+  "doi": "https://doi.org/10.1007/978-1-4684-9027-5",
+  "title": "Probability Tables for Locating Elliptical Underground Masses with a Rectangular Grid",
+  "year": 1965,
+  "type": "",
+  "note": "identified by web search during full-text assessment (K3/K5 citation chasing)",
+  "route": "web search / citation chasing"
+ }
+]

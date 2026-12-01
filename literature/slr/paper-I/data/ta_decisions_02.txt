@@ -1,0 +1,422 @@
+139:INC:search game, worst-case searcher vs hider
+140:E1:off-topic
+141:E6:theory/algorithm not bearing on K1-K8
+142:E6:theory/algorithm not bearing on K1-K8
+143:E1:off-topic
+144:E1:off-topic
+145:E1:off-topic
+146:E1:off-topic
+147:E2:application of a standard method
+148:E2:application of a standard method
+149:E6:theory/algorithm not bearing on K1-K8
+150:E6:theory/algorithm not bearing on K1-K8
+151:E6:theory/algorithm not bearing on K1-K8
+152:E2:application of a standard method
+153:E1:off-topic
+154:INC:caching (search) game with hidden material
+155:E6:theory/algorithm not bearing on K1-K8
+156:E1:off-topic
+157:E2:application of a standard method
+158:E1:off-topic
+159:E1:off-topic
+160:E1:off-topic
+161:E2:application of a standard method
+162:E1:off-topic
+163:E1:off-topic
+164:E2:application of a standard method
+165:E2:application of a standard method
+166:E1:off-topic
+167:E1:off-topic
+168:E1:off-topic
+169:E1:off-topic
+170:E1:off-topic
+171:E1:off-topic
+172:E1:off-topic
+173:E1:off-topic
+174:E2:application of a standard method
+175:E1:off-topic
+176:E1:off-topic
+177:E1:off-topic
+178:E1:off-topic
+179:E4:not a scholarly work / paratext
+180:E1:off-topic
+181:INC:random testing underestimates worst-case error
+182:E4:not a scholarly work / paratext
+183:E1:off-topic
+184:E4:not a scholarly work / paratext
+185:E1:off-topic
+186:E4:not a scholarly work / paratext
+187:INC:Clopper-Pearson PAC bounds for failure probability
+188:E6:theory/algorithm not bearing on K1-K8
+189:E4:not a scholarly work / paratext
+190:E4:not a scholarly work / paratext
+191:INC:risk control certifies rates not magnitudes
+192:E3:not English
+193:E2:application of a standard method
+194:E1:off-topic
+195:E2:application of a standard method
+196:E4:not a scholarly work / paratext
+197:E2:application of a standard method
+198:E1:off-topic
+199:E2:application of a standard method
+200:E1:off-topic
+201:E1:off-topic
+202:E1:off-topic
+203:E1:off-topic
+204:INC:stopping rules for evaluation, rate-bounded
+205:E2:application of a standard method
+206:E2:application of a standard method
+207:E3:not English
+208:E6:theory/algorithm not bearing on K1-K8
+209:E1:off-topic
+210:E1:off-topic
+211:E3:not English
+212:E1:off-topic
+213:E1:off-topic
+214:E4:not a scholarly work / paratext
+215:E1:off-topic
+216:E2:application of a standard method
+217:E1:off-topic
+218:E2:application of a standard method
+219:E4:not a scholarly work / paratext
+220:E1:off-topic
+221:E2:application of a standard method
+222:E1:off-topic
+223:INC:designing surveillance to demonstrate absence
+224:E2:application of a standard method
+225:E2:application of a standard method
+226:E4:not a scholarly work / paratext
+227:INC:when absence of evidence is evidence of absence (equivalence)
+228:E1:off-topic
+229:E1:off-topic
+230:E2:application of a standard method
+231:E4:not a scholarly work / paratext
+232:E4:not a scholarly work / paratext
+233:E1:off-topic
+234:E1:off-topic
+235:E6:theory/algorithm not bearing on K1-K8
+236:E1:off-topic
+237:E1:off-topic
+238:E2:application of a standard method
+239:E4:not a scholarly work / paratext
+240:E1:off-topic
+241:E1:off-topic
+242:E2:application of a standard method
+243:INC:scenario-tree analysis of zero detections
+244:E4:not a scholarly work / paratext
+245:E4:not a scholarly work / paratext
+246:E1:off-topic
+247:E2:application of a standard method
+248:E1:off-topic
+249:E2:application of a standard method
+250:E4:not a scholarly work / paratext
+251:E2:application of a standard method
+252:E4:not a scholarly work / paratext
+253:E1:off-topic
+254:E1:off-topic
+255:E2:application of a standard method
+256:E1:off-topic
+257:E1:off-topic
+258:E1:off-topic
+259:E1:off-topic
+260:E1:off-topic
+261:E1:off-topic
+262:E1:off-topic
+263:E1:off-topic
+264:E4:not a scholarly work / paratext
+265:INC:planning freedom-from-infection surveillance
+266:E4:not a scholarly work / paratext
+267:E1:off-topic
+268:E1:off-topic
+269:E1:off-topic
+270:E1:off-topic
+271:E1:off-topic
+272:INC:upper bounds from conditional non-detections
+273:E1:off-topic
+274:E1:off-topic
+275:E4:not a scholarly work / paratext
+276:E4:not a scholarly work / paratext
+277:E1:off-topic
+278:E4:not a scholarly work / paratext
+279:E4:not a scholarly work / paratext
+280:E4:not a scholarly work / paratext
+281:E1:off-topic
+282:E2:application of a standard method
+283:E1:off-topic
+284:E3:not English
+285:E1:off-topic
+286:E1:off-topic
+287:E4:not a scholarly work / paratext
+288:E4:not a scholarly work / paratext
+289:E1:off-topic
+290:E4:not a scholarly work / paratext
+291:E4:not a scholarly work / paratext
+292:E1:off-topic
+293:E4:not a scholarly work / paratext
+294:E1:off-topic
+295:E4:not a scholarly work / paratext
+296:E4:not a scholarly work / paratext
+297:E1:off-topic
+298:E4:not a scholarly work / paratext
+299:E1:off-topic
+300:E4:not a scholarly work / paratext
+301:E1:off-topic
+302:E3:not English
+303:E1:off-topic
+304:E1:off-topic
+305:E4:not a scholarly work / paratext
+306:E1:off-topic
+307:E1:off-topic
+308:E1:off-topic
+309:E1:off-topic
+310:E1:off-topic
+311:E1:off-topic
+312:E4:not a scholarly work / paratext
+313:E6:theory/algorithm not bearing on K1-K8
+314:E1:off-topic
+315:E1:off-topic
+316:E4:not a scholarly work / paratext
+317:E1:off-topic
+318:E1:off-topic
+319:INC:global optimisation with unknown Lipschitz constant
+320:E6:theory/algorithm not bearing on K1-K8
+321:E6:theory/algorithm not bearing on K1-K8
+322:E4:not a scholarly work / paratext
+323:E6:theory/algorithm not bearing on K1-K8
+324:E2:application of a standard method
+325:E1:off-topic
+326:E6:theory/algorithm not bearing on K1-K8
+327:E1:off-topic
+328:E6:theory/algorithm not bearing on K1-K8
+329:E6:theory/algorithm not bearing on K1-K8
+330:E5:certificate in a different sense (NN robustness)
+331:E2:application of a standard method
+332:E2:application of a standard method
+333:E2:application of a standard method
+334:E1:off-topic
+335:E1:off-topic
+336:E1:off-topic
+337:E5:certificate in a different sense (NN robustness)
+338:E1:off-topic
+339:E1:off-topic
+340:E6:theory/algorithm not bearing on K1-K8
+341:E1:off-topic
+342:E1:off-topic
+343:E1:off-topic
+344:E1:off-topic
+345:E1:off-topic
+346:E1:off-topic
+347:E6:theory/algorithm not bearing on K1-K8
+348:E6:theory/algorithm not bearing on K1-K8
+349:E1:off-topic
+350:E6:theory/algorithm not bearing on K1-K8
+351:E6:theory/algorithm not bearing on K1-K8
+352:E1:off-topic
+353:E1:off-topic
+354:E1:off-topic
+355:E6:theory/algorithm not bearing on K1-K8
+356:INC:model inaccuracy in data-processing uncertainty
+357:INC:model inaccuracy in data-processing uncertainty (conference)
+358:E6:theory/algorithm not bearing on K1-K8
+359:E1:off-topic
+360:E1:off-topic
+361:E6:theory/algorithm not bearing on K1-K8
+362:E1:off-topic
+363:E1:off-topic
+364:E1:off-topic
+365:E6:theory/algorithm not bearing on K1-K8
+366:E1:off-topic
+367:E1:off-topic
+368:E1:off-topic
+369:E1:off-topic
+370:E3:not English
+371:E1:off-topic
+372:E1:off-topic
+373:E1:off-topic
+374:E1:off-topic
+375:E1:off-topic
+376:E1:off-topic
+377:E1:off-topic
+378:E4:not a scholarly work / paratext
+379:E4:not a scholarly work / paratext
+380:E4:not a scholarly work / paratext
+381:INC:conformal risk control
+382:INC:Learn-then-Test for specification claims
+383:INC:anytime-valid conformal risk control
+384:E2:application of a standard method
+385:E6:theory/algorithm not bearing on K1-K8
+386:E6:theory/algorithm not bearing on K1-K8
+387:E6:theory/algorithm not bearing on K1-K8
+388:E6:theory/algorithm not bearing on K1-K8
+389:E2:application of a standard method
+390:INC:worst-group conformal risk control
+391:E2:application of a standard method
+392:E2:application of a standard method
+393:E2:application of a standard method
+394:INC:risk certification under stream dependence
+395:E2:application of a standard method
+396:E6:theory/algorithm not bearing on K1-K8
+397:E2:application of a standard method
+398:E2:application of a standard method
+399:E4:not a scholarly work / paratext
+400:E2:application of a standard method
+401:E6:theory/algorithm not bearing on K1-K8
+402:E2:application of a standard method
+403:E2:application of a standard method
+404:E6:theory/algorithm not bearing on K1-K8
+405:E2:application of a standard method
+406:E2:application of a standard method
+407:E6:theory/algorithm not bearing on K1-K8
+408:E4:not a scholarly work / paratext
+409:E1:off-topic
+410:E6:theory/algorithm not bearing on K1-K8
+411:E4:not a scholarly work / paratext
+412:E6:theory/algorithm not bearing on K1-K8
+413:E1:off-topic
+414:E2:application of a standard method
+415:E4:not a scholarly work / paratext
+416:E2:application of a standard method
+417:INC:worst-case identification, binary observations
+418:INC:estimation error bounds with unmodeled dynamics
+419:INC:updating under unknown unknowns
+420:E1:off-topic
+421:INC:detecting unknown unknowns in learning systems
+422:E6:theory/algorithm not bearing on K1-K8
+423:E6:theory/algorithm not bearing on K1-K8
+424:E6:theory/algorithm not bearing on K1-K8
+425:E2:application of a standard method
+426:E1:off-topic
+427:E6:theory/algorithm not bearing on K1-K8
+428:E4:not a scholarly work / paratext
+429:E2:application of a standard method
+430:E1:off-topic
+431:E2:application of a standard method
+432:E1:off-topic
+433:E2:application of a standard method
+434:INC:H-infinity identification and model-quality bounds
+435:INC:conditions for robust identification
+436:E6:theory/algorithm not bearing on K1-K8
+437:E1:off-topic
+438:E6:theory/algorithm not bearing on K1-K8
+439:E2:application of a standard method
+440:E6:theory/algorithm not bearing on K1-K8
+441:E1:off-topic
+442:E1:off-topic
+443:E1:off-topic
+444:E2:application of a standard method
+445:E1:off-topic
+446:E2:application of a standard method
+447:E2:application of a standard method
+448:E1:off-topic
+449:E6:theory/algorithm not bearing on K1-K8
+450:E6:theory/algorithm not bearing on K1-K8
+451:E2:application of a standard method
+452:INC:pointwise bias error bounds, min-max design
+453:INC:pointwise bias error bounds (journal)
+454:E1:off-topic
+455:E1:off-topic
+456:E1:off-topic
+457:E1:off-topic
+458:E1:off-topic
+459:E1:off-topic
+460:E2:application of a standard method
+461:E1:off-topic
+462:E1:off-topic
+463:E1:off-topic
+464:E4:not a scholarly work / paratext
+465:E1:off-topic
+466:E1:off-topic
+467:INC:sample size for POD curves
+468:INC:flaw detectability from few hit/miss data
+469:INC:POD point-estimate demonstration
+470:INC:design of experiments for POD validation
+471:E2:application of a standard method
+472:E6:theory/algorithm not bearing on K1-K8
+473:INC:small-sample risk in POD (tolerance intervals)
+474:E2:application of a standard method
+475:E6:theory/algorithm not bearing on K1-K8
+476:E2:application of a standard method
+477:E2:application of a standard method
+478:INC:POD curves derivation and use
+479:E2:application of a standard method
+480:E6:theory/algorithm not bearing on K1-K8
+481:INC:ENIQ POD technical document
+482:E2:application of a standard method
+483:INC:optimum sample size for POD experiment
+484:E2:application of a standard method
+485:E2:application of a standard method
+486:E2:application of a standard method
+487:E2:application of a standard method
+488:E2:application of a standard method
+489:E2:application of a standard method
+490:E2:application of a standard method
+491:E6:theory/algorithm not bearing on K1-K8
+492:E1:off-topic
+493:INC:detector performance with few targets
+494:INC:reliability of nondestructive inspection
+495:E1:off-topic
+496:E1:off-topic
+497:INC:statistical model checking overview
+498:INC:sequential frequentist estimation in SMC
+499:INC:sequential estimation in SMC (conference)
+500:INC:confidence bounds for SMC
+501:E2:application of a standard method
+502:E2:application of a standard method
+503:E6:theory/algorithm not bearing on K1-K8
+504:E6:theory/algorithm not bearing on K1-K8
+505:E2:application of a standard method
+506:E1:off-topic
+507:E6:theory/algorithm not bearing on K1-K8
+508:INC:optimal uncertainty quantification
+509:INC:convex OUQ
+510:INC:OUQ with model uncertainty and legacy data
+511:E6:theory/algorithm not bearing on K1-K8
+512:INC:OUQ for legacy observations of Lipschitz functions
+513:INC:OUQ thesis
+514:E2:application of a standard method
+515:E6:theory/algorithm not bearing on K1-K8
+516:E1:off-topic
+517:E3:not English
+518:E6:theory/algorithm not bearing on K1-K8
+519:INC:distributional robustness vs Bayesian brittleness
+520:E2:application of a standard method
+521:E6:theory/algorithm not bearing on K1-K8
+522:E6:theory/algorithm not bearing on K1-K8
+523:E6:theory/algorithm not bearing on K1-K8
+524:E1:off-topic
+525:E2:application of a standard method
+526:E2:application of a standard method
+527:E2:application of a standard method
+528:E2:application of a standard method
+529:E2:application of a standard method
+530:E4:not a scholarly work / paratext
+531:E2:application of a standard method
+532:E6:theory/algorithm not bearing on K1-K8
+533:E2:application of a standard method
+534:E1:off-topic
+535:E4:not a scholarly work / paratext
+536:E1:off-topic
+537:E1:off-topic
+538:E2:application of a standard method
+539:E1:off-topic
+540:E1:off-topic
+541:E6:theory/algorithm not bearing on K1-K8
+542:E1:off-topic
+543:INC:Toward Machine Wald
+544:INC:optimal bounds in model certification and validation
+545:E2:application of a standard method
+546:INC:Toward Machine Wald (2015)
+547:INC:Machine Wald preprint
+548:INC:brittleness of Bayesian inference
+549:E1:off-topic
+550:E1:off-topic
+551:E1:off-topic
+552:INC:GP imprecision in Bayesian optimisation
+553:E6:theory/algorithm not bearing on K1-K8
+554:E2:application of a standard method
+555:E6:theory/algorithm not bearing on K1-K8
+556:E6:theory/algorithm not bearing on K1-K8
+557:E1:off-topic
+558:E1:off-topic
+559:E1:off-topic
+560:E1:off-topic

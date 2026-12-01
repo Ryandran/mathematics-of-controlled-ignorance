@@ -1,0 +1,252 @@
+[
+ {
+  "sid": "DB004",
+  "status": "included",
+  "ref": "Binev, P., Cohen, A. K., Dahmen, W., DeVore, R., Petrova, G., & Wojtaszczyk, P. (2017). Data Assimilation in Reduced Modeling. SIAM/ASA Journal on Uncertainty Quantification. https://doi.org/10.1137/15m1025384"
+ },
+ {
+  "sid": "DB014",
+  "status": "included",
+  "ref": "DeVore, R., Nowak, R. D., Parhi, R., Petrova, G., & Siegel, J. W. (2025). Optimal Recovery Meets Minimax Estimation. arXiv. https://doi.org/10.48550/arxiv.2502.17671"
+ },
+ {
+  "sid": "DB018",
+  "status": "included",
+  "ref": "Foucart, S., Liao, C., Shahrampour, S., & Wang, Y. (2022). Learning from non-random data in Hilbert spaces: an optimal recovery perspective. Sampling Theory Signal Processing and Data Analysis. https://doi.org/10.1007/s43670-022-00022-w"
+ },
+ {
+  "sid": "DB020",
+  "status": "included",
+  "ref": "Foucart, S. (2023). Full recovery from point values: an optimal algorithm for Chebyshev approximability prior. Advances in Computational Mathematics. https://doi.org/10.1007/s10444-023-10063-x"
+ },
+ {
+  "sid": "DB036",
+  "status": "included",
+  "ref": "Kyng, R., Rao, A. B., Sachdeva, S., & Spielman, D. A. (2015). Algorithms for Lipschitz Learning on Graphs. Conference on Learning Theory. https://doi.org/10.48550/arxiv.1505.00290"
+ },
+ {
+  "sid": "DB037",
+  "status": "included",
+  "ref": "Foucart, S. (2026). Learning the maximum of a H\u00f6lder function from inexact data. Proceedings of the American Mathematical Society. https://doi.org/10.1090/proc/17456"
+ },
+ {
+  "sid": "DB050",
+  "status": "included",
+  "ref": "Sonnleitner, M., & Ullrich, M. (2023). On the power of iid information for linear approximation. Journal of Applied and Numerical Analysis. https://doi.org/10.30970/ana.2023.1.88"
+ },
+ {
+  "sid": "DB059",
+  "status": "included",
+  "ref": "Binev, P., Bonito, A., DeVore, R., & Petrova, G. (2024). Optimal learning. CALCOLO. https://doi.org/10.1007/s10092-023-00564-y"
+ },
+ {
+  "sid": "DB091",
+  "status": "included",
+  "ref": "Bouttier, C., Cesari, T., Ducoffe, M., & Gerchinovitz, S. (2020). Regret analysis of the Piyavskii-Shubert algorithm for global Lipschitz optimization. arXiv. https://doi.org/10.48550/arxiv.2002.02390"
+ },
+ {
+  "sid": "DB092",
+  "status": "included",
+  "ref": "Malherbe, C., & Vayatis, N. (2017). Global optimization of Lipschitz functions. Proceedings of the 34th International Conference on Machine Learning (PMLR 70). https://doi.org/10.48550/arxiv.1703.02628",
+  "note": "metadata corrected manually"
+ },
+ {
+  "sid": "DB093",
+  "status": "included",
+  "ref": "Fourati, F., Alouini, M., & Aggarwal, V. (2026). ECPv2: Fast, Efficient, and Scalable Global Optimization of Lipschitz Functions. Proceedings of the AAAI Conference on Artificial Intelligence. https://doi.org/10.1609/aaai.v40i43.41018"
+ },
+ {
+  "sid": "DB094",
+  "status": "included",
+  "ref": "Bachoc, F., Cesari, T., & Gerchinovitz, S. (2021). Instance-Dependent Bounds for Zeroth-order Lipschitz Optimization with Error Certificates. neural information processing systems. https://doi.org/10.48550/arxiv.2102.01977"
+ },
+ {
+  "sid": "DB095",
+  "status": "included",
+  "ref": "Fourati, F., Kharrat, S., Aggarwal, V., & Alouini, M. (2025). Every Call is Precious: Global Optimization of Black-Box Functions with Unknown Lipschitz Constants. International Conference on Artificial Intelligence and Statistics."
+ },
+ {
+  "sid": "DB103",
+  "status": "included",
+  "ref": "Huang, J., Roberts, S., & Calliess, J. (2023). On the sample complexity of Lipschitz constant estimation. Oxford University Research Archive (ORA) (University of Oxford)."
+ },
+ {
+  "sid": "DB139",
+  "status": "included",
+  "ref": "Kleiner, I. (2026). An Exact Solution of the Two-Ball Multi-Look Search Game with Three Boxes and Heterogeneous Costs. arXiv. https://doi.org/10.48550/arxiv.2608.05406"
+ },
+ {
+  "sid": "DB154",
+  "status": "included",
+  "ref": "Lidbetter, T. (2015). A Caching Game with Infinitely Divisible Hidden Material. SIAM Journal on Control and Optimization. https://doi.org/10.1137/140997075"
+ },
+ {
+  "sid": "DB181",
+  "status": "included",
+  "ref": "Roy, S., Yoo, J., Chakraborty, S., & Alam, S. B. (2026). Targeted search shows that random-device testing underestimates worst-case error in a simulated wave-based neural operator. arXiv. https://doi.org/10.48550/arxiv.2610.07529"
+ },
+ {
+  "sid": "DB187",
+  "status": "included",
+  "ref": "Nazeri, M., Schmuck, A., Soudjani, S., & Abate, A. (2026). Sound Probabilistic Safety Bounds for Large Language Models. arXiv. https://doi.org/10.48550/arxiv.2607.20286"
+ },
+ {
+  "sid": "DB191",
+  "status": "included",
+  "ref": "Yang, Z., Jiang, L., Li, C., & Zhao, G. (2026). Risk Control Certifies Rates, Not Magnitudes: An Audit of Selective Fetal Biometry. arXiv. https://doi.org/10.48550/arxiv.2611.05851"
+ },
+ {
+  "sid": "DB381",
+  "status": "included",
+  "ref": "Angelopoulos, A. N., Bates, S., Fisch, A., Lei, L., & Schuster, T. (2024). Conformal Risk Control. International Conference on Learning Representations. https://doi.org/10.48550/arxiv.2208.02814"
+ },
+ {
+  "sid": "DB383",
+  "status": "included",
+  "ref": "Hultberg, B., Zachariah, D., & Ribeiro, A. H. (2026). Anytime-Valid Conformal Risk Control. arXiv. https://doi.org/10.48550/arxiv.2602.04364"
+ },
+ {
+  "sid": "DB394",
+  "status": "included",
+  "ref": "Xu, J., & Lu, Q. (2026). StreamLTT: Risk Certification for Policy Selection under Stream Dependence. arXiv."
+ },
+ {
+  "sid": "DB452",
+  "status": "included",
+  "ref": "Papila, M., Haftka, R. T., & Watson, L. T. (2004). Pointwise Bias Error Bounds for Response Surface Approximations and Min-Max Bias Design. Sabanci University."
+ },
+ {
+  "sid": "DB469",
+  "status": "included",
+  "ref": "Koshti, A. M. (2017). Optimizing probability of detection point estimate demonstration. Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE. https://doi.org/10.1117/12.2257484"
+ },
+ {
+  "sid": "DB508",
+  "status": "included",
+  "ref": "Owhadi, H., Scovel, C., Sullivan, T. J., McKerns, M. M., & Ort\u00edz, M. (2013). Optimal Uncertainty Quantification. SIAM Review. https://doi.org/10.1137/10080782x"
+ },
+ {
+  "sid": "DB509",
+  "status": "included",
+  "ref": "Han, S., Tao, M., Topcu, U., Owhadi, H., & Murray, R. M. (2015). Convex Optimal Uncertainty Quantification. SIAM Journal on Optimization. https://doi.org/10.1137/13094712x"
+ },
+ {
+  "sid": "DB512",
+  "status": "included",
+  "ref": "Sullivan, T. J., McKerns, M. M., Meyer, D., Theil, F., Owhadi, H., & Ort\u00edz, M. (2013). Optimal uncertainty quantification for legacy data observations of Lipschitz functions. ESAIM Mathematical Modelling and Numerical Analysis. https://doi.org/10.1051/m2an/2013083"
+ },
+ {
+  "sid": "DB543",
+  "status": "included",
+  "ref": "Owhadi, H., & Scovel, C. (2017). Toward Machine Wald. Springer eBooks. https://doi.org/10.1007/978-3-319-12385-1_3"
+ },
+ {
+  "sid": "DB544",
+  "status": "included",
+  "ref": "McKerns, M., Alexander, F. J., Hickmann, K. S., Sullivan, T. J., & Vaughan, D. E. (2020). Optimal Bounds on Nonlinear Partial Differential Equations in Model Certification, Validation, and Experiment Design. WORLD SCIENTIFIC eBooks. https://doi.org/10.1142/9789811204579_0014"
+ },
+ {
+  "sid": "DB548",
+  "status": "included",
+  "ref": "Owhadi, H., & Scovel, C. (2016). Brittleness of Bayesian inference and new Selberg formulas. Communications in Mathematical Sciences, 14(1). https://doi.org/10.4310/cms.2016.v14.n1.a5",
+  "note": "metadata corrected manually"
+ },
+ {
+  "sid": "DB552",
+  "status": "included",
+  "ref": "Rodemann, J., & Augustin, T. (2022). Accounting for Gaussian Process Imprecision in Bayesian Optimization. Lecture notes in computer science. https://doi.org/10.1007/978-3-030-98018-4_8"
+ },
+ {
+  "sid": "DB564",
+  "status": "included",
+  "ref": "Davidson, J. R. (1995). Monte Carlo tests of the ELIPGRID-PC algorithm. U.S. Department of Energy, Office of Scientific and Technical Information. https://doi.org/10.2172/52637",
+  "note": "metadata corrected manually"
+ },
+ {
+  "sid": "OM09",
+  "status": "included",
+  "ref": "Bates, S., Angelopoulos, A. N., Lei, L., Malik, J., & Jordan, M. I. (2021). Distribution-free, Risk-controlling Prediction Sets. Journal of the ACM. https://doi.org/10.1145/3478535"
+ },
+ {
+  "sid": "OM10",
+  "status": "included",
+  "ref": "Angelopoulos, A. N., Bates, S., Cand\u00e8s, E. J., Jordan, M. I., & Lei, L. (2025). Learn then test: Calibrating predictive algorithms to achieve risk control. The Annals of Applied Statistics. https://doi.org/10.1214/24-aoas1998"
+ },
+ {
+  "sid": "OM14",
+  "status": "included",
+  "ref": "Fiedler, C., Scherer, C. W., & Trimpe, S. (2021). Practical and Rigorous Uncertainty Bounds for Gaussian Process Regression. Proceedings of the AAAI Conference on Artificial Intelligence. https://doi.org/10.1609/aaai.v35i8.16912"
+ },
+ {
+  "sid": "OM15",
+  "status": "included",
+  "ref": "Bogunovic, I., & Krause, A. (2021). Misspecified Gaussian Process Bandit Optimization. neural information processing systems. https://doi.org/10.48550/arxiv.2111.05008"
+ },
+ {
+  "sid": "OM16",
+  "status": "included",
+  "ref": "Wynne, G., Briol, F.-X., & Girolami, M. (2021). Convergence guarantees for Gaussian process means with misspecified likelihoods and smoothness. Journal of Machine Learning Research. https://doi.org/10.48550/arxiv.2001.10818",
+  "note": "metadata corrected manually"
+ },
+ {
+  "sid": "OM17",
+  "status": "included",
+  "ref": "Kanagawa, M., Hennig, P., Sejdinovi\u0107, D., & Sriperumbudur, B. K. (2018). Gaussian Processes and Kernel Methods: A Review on Connections and Equivalences. arXiv. https://doi.org/10.48550/arxiv.1807.02582"
+ },
+ {
+  "sid": "OM20",
+  "status": "included",
+  "ref": "Howard, S. R., Ramdas, A., McAuliffe, J., & Sekhon, J. S. (2021). Time-uniform, nonparametric, nonasymptotic confidence sequences. The Annals of Statistics. https://doi.org/10.1214/20-aos1991"
+ },
+ {
+  "sid": "OM21",
+  "status": "included",
+  "ref": "Hokanson, J. M., & Constantine, P. G. (2021). A Lipschitz Matrix for Parameter Reduction in Computational Science. SIAM Journal on Scientific Computing. https://doi.org/10.1137/20m1364850"
+ },
+ {
+  "sid": "OM01",
+  "status": "cited, not retrieved",
+  "ref": "Micchelli, C. A., Rivlin, T. J., & Winograd, S. (1976). The optimal recovery of smooth functions. Numerische Mathematik. https://doi.org/10.1007/bf01395972"
+ },
+ {
+  "sid": "OM05",
+  "status": "cited, not retrieved",
+  "ref": "Sukharev, A. G. (1992). Minimax Models in the Theory of Numerical Methods. Springer eBooks. https://doi.org/10.1007/978-94-011-2759-2"
+ },
+ {
+  "sid": "OM06",
+  "status": "cited, not retrieved",
+  "ref": "Alpern, S., & Gal, S. (2003). The Theory of Search Games and Rendezvous. Kluwer Academic Publishers eBooks. https://doi.org/10.1007/b100809"
+ },
+ {
+  "sid": "OM07",
+  "status": "cited, not retrieved",
+  "ref": "Low, M. G. (1997). On nonparametric confidence intervals. The Annals of Statistics. https://doi.org/10.1214/aos/1030741084"
+ },
+ {
+  "sid": "OM08",
+  "status": "cited, not retrieved",
+  "ref": "Martin, P., Cameron, A. R., & Greiner, M. (2007). Demonstrating freedom from disease using multiple complex data sources. Preventive Veterinary Medicine. https://doi.org/10.1016/j.prevetmed.2006.09.008"
+ },
+ {
+  "sid": "OM19",
+  "status": "cited, not retrieved",
+  "ref": "Berger, R. L. (1982). Multiparameter Hypothesis Testing and Acceptance Sampling. Technometrics. https://doi.org/10.1080/00401706.1982.10487790"
+ },
+ {
+  "sid": "OM22",
+  "status": "cited, not retrieved",
+  "ref": "Ruckle, W. H. (1983). Geometric games and their applications (Research Notes in Mathematics 82). Pitman.",
+  "note": "metadata corrected manually"
+ },
+ {
+  "sid": "OM24",
+  "status": "cited, not retrieved",
+  "ref": "Barry, J., & Nicholson, M. (1993). Measuring the probability of patch detection for four spatial sampling designs. Journal of Applied Statistics. https://doi.org/10.1080/0266476930000081"
+ },
+ {
+  "sid": "OM25",
+  "status": "cited, not retrieved",
+  "ref": "Savinskii, I. D. (1965). Probability Tables for Locating Elliptical Underground Masses with a Rectangular Grid. Springer eBooks. https://doi.org/10.1007/978-1-4684-9027-5"
+ }
+]

@@ -177,4 +177,6 @@ Field: title and abstract. Language is not filtered at search time; it is applie
 
 | Date | Amendment | Reason |
 |---|---|---|
-| — | — | — |
+| 2026-12-02 | **A1.** Exclusion code **E6** added at title/abstract stage: "theory or algorithm within the general area (approximation, recovery, optimisation, testing) for a function class, error criterion or task not covered by K1–K8". | Added after reading the first 138 titles and before any decision was recorded. Without it, many pure-theory records (e.g. L2 recovery of Sobolev or Besov classes) would have passed to full text only to receive F1. E6 is the same criterion as F1, applied earlier. |
+| 2026-12-02 | **A2.** Strand **S13** (grid-sampling detection of hot spots / hidden targets, K5) added and run on the same day. Six known items found by web search were added under "other methods" (Hokanson & Constantine 2021; Ruckle 1983; Kintigh 1988; Barry & Nicholson 1993; Savinskii 1965). | During full-text assessment, web searches for K3 and K5 surfaced two relevant literatures that S01–S12 did not retrieve: Lipschitz-matrix parameter reduction, and hot-spot detection by grid sampling. This is a sensitivity failure of the original strings, reported as a limitation. |
+| 2026-12-02 | **A3.** F2 records are counted as *additional reports of included studies*, not as excluded reports. | Follows the wording of §7 and PRISMA 2020's "reports of included studies" box. |

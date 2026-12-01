@@ -1,0 +1,68 @@
+[
+ {
+  "strand": "S01",
+  "claims": "K1, K2, K3",
+  "query": "(\"optimal recovery\" OR \"information-based complexity\" OR \"Lipschitz extension\" OR \"McShane extension\" OR \"Whitney extension\" OR \"Chebyshev radius\") AND (\"function values\" OR \"point evaluations\" OR \"point values\" OR \"scattered data\" OR \"covering radius\" OR \"fill distance\" OR \"dispersion\" OR \"worst-case error\" OR \"data assimilation\" OR \"model class\")"
+ },
+ {
+  "strand": "S02",
+  "claims": "K1, K2",
+  "query": "Lipschitz AND (\"global optimization\" OR Piyavskii OR Shubert) AND (certificate OR certified OR guarantee OR \"stopping rule\" OR \"upper bound on the maximum\")"
+ },
+ {
+  "strand": "S03",
+  "claims": "K5",
+  "query": "(\"hidden target\" OR \"undetected target\" OR \"missed detection\" OR \"search game\" OR \"hide-and-seek\" OR \"hider\") AND (minimax OR \"worst-case\" OR \"randomized strategy\") AND (sampling OR inspection OR \"point observations\" OR \"search effort\")"
+ },
+ {
+  "strand": "S04",
+  "claims": "K6",
+  "query": "(\"Clopper-Pearson\" OR \"binomial confidence\" OR \"intersection-union\") AND (certification OR verification OR validation) AND (scenario OR \"worst-case\" OR \"miss probability\" OR \"failure probability\")"
+ },
+ {
+  "strand": "S05",
+  "claims": "K4, K8",
+  "query": "(\"evidence of absence\" OR \"proof of absence\" OR \"probability of absence\" OR \"certify absence\" OR \"demonstrating absence\") AND (bound OR guarantee OR \"upper limit\" OR \"confidence\") AND (sampling OR survey OR inspection OR observations)"
+ },
+ {
+  "strand": "S06",
+  "claims": "K7",
+  "query": "(\"Lipschitz constant\" OR \"noise level\" OR \"smoothness constant\") AND (misspecified OR misspecification OR \"unknown Lipschitz\" OR \"overestimated\" OR \"underestimated\") AND (bound OR certificate OR \"confidence band\" OR guarantee)"
+ },
+ {
+  "strand": "S07",
+  "claims": "K6, K8",
+  "query": "(\"risk-controlling prediction\" OR \"conformal risk control\" OR \"learn then test\" OR \"Learn-then-Test\") AND (\"worst-case\" OR \"family-wise\" OR \"multiple testing\" OR \"distribution shift\" OR \"multiple environments\" OR \"maximum risk\")"
+ },
+ {
+  "strand": "S08",
+  "claims": "K4, K8",
+  "query": "(\"model discrepancy\" OR \"model inadequacy\" OR \"missing physics\" OR \"unmodeled dynamics\" OR \"unknown unknowns\") AND (\"worst-case\" OR certificate OR \"guaranteed bound\" OR \"rigorous bound\") AND (observations OR data OR measurements)"
+ },
+ {
+  "strand": "S09",
+  "claims": "K5, K6",
+  "query": "(\"probability of detection\" OR \"a90/95\" OR \"POD curve\") AND (demonstration OR certification OR qualification) AND (\"hit/miss\" OR \"hit-miss\" OR binomial OR \"sample size\")"
+ },
+ {
+  "strand": "S10",
+  "claims": "K6",
+  "query": "\"statistical model checking\" AND (\"Clopper-Pearson\" OR \"confidence interval\" OR \"Chernoff\") AND (\"rare\" OR \"worst-case\" OR \"failure probability\" OR \"guarantee\")"
+ },
+ {
+  "strand": "S11",
+  "claims": "K7, K8",
+  "query": "\"optimal uncertainty quantification\" OR ((\"info-gap\" OR \"information-gap\") AND (\"unknown unknowns\" OR \"severe uncertainty\" OR \"model uncertainty\") AND (certification OR \"robustness function\") AND (bound OR \"worst-case\"))"
+ },
+ {
+  "strand": "S12",
+  "claims": "K7",
+  "query": "(\"Gaussian process\" OR kernel) AND (\"uniform error bound\" OR \"frequentist uncertainty bound\" OR \"confidence bound\" OR \"uncertainty bound\") AND (misspecified OR misspecification OR \"unknown RKHS norm\" OR \"unknown Lipschitz constant\")"
+ },
+ {
+  "strand": "S13",
+  "claims": "K5",
+  "query": "(\"hot spot\" OR \"hotspot\" OR \"hidden target\" OR \"elliptical target\" OR \"patch\" OR \"buried\") AND (\"grid sampling\" OR \"systematic sampling\" OR \"sampling grid\" OR \"drilling pattern\" OR \"square grid\" OR \"shovel test\") AND (\"probability of detection\" OR \"probability of locating\" OR \"probability of missing\" OR \"detection probability\" OR \"probability of intersection\" OR \"intersection probability\")",
+  "amendment": "A2"
+ }
+]

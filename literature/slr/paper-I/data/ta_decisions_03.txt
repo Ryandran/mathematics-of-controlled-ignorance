@@ -1,0 +1,6 @@
+561:INC:target intersection probabilities for grid search
+562:INC:risk reduction in line-grid search for elliptical targets
+563:E1:off-topic
+564:INC:hot-spot detection probability by grid sampling (ELIPGRID)
+565:E1:off-topic
+566:E1:off-topic

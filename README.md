@@ -71,6 +71,8 @@ Start with [`docs/charter/01_Research_Foundation.md`](docs/charter/01_Research_F
 
 **Programme audit and synthesis (2026-12-01):** [`synthesis/MCI_Programme_Audit_and_Synthesis_Report.md`](synthesis/MCI_Programme_Audit_and_Synthesis_Report.md) · stage table [`synthesis/stage_table.md`](synthesis/stage_table.md) · machine-readable audit [`synthesis/programme_audit.json`](synthesis/programme_audit.json).
 
+**SLR-P1, prior-art review for Paper I (2026-12-02, provisional):** [`literature/slr/paper-I/SLR-P1_report.md`](literature/slr/paper-I/SLR-P1_report.md). PRISMA 2020, 566 records screened, 40 studies included. No Paper I component meets the originality criterion; second-reviewer verification is pending.
+
 ## Research programme
 
 | Paper | Working title | Status |

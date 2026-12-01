@@ -1,0 +1,47 @@
+{
+ "identified_database": 573,
+ "duplicates_removed": 7,
+ "screened": 566,
+ "ta_excluded": {
+  "E1": 209,
+  "E2": 102,
+  "E3": 12,
+  "E4": 50,
+  "E5": 2,
+  "E6": 99
+ },
+ "db": {
+  "sought": 92,
+  "not_retrieved": 54,
+  "assessed": 38,
+  "excluded": {
+   "F1": 2
+  },
+  "additional_reports": 4,
+  "studies_included": 32
+ },
+ "other_methods": {
+  "identified": 25,
+  "sought": 25,
+  "not_retrieved": 17,
+  "assessed": 8,
+  "excluded": {},
+  "additional_reports": 0,
+  "studies_included": 8
+ },
+ "studies_included_total": 40,
+ "reports_of_included_total": 44,
+ "invariants": {
+  "I1 identified - removed = screened": true,
+  "I2 screened - excluded(T/A) = sought (database)": true,
+  "I3 sum of E codes = excluded(T/A)": true,
+  "I4[db] sought - not retrieved = assessed": true,
+  "I5[db] assessed - F1/F3 - F2 = studies": true,
+  "I6[db] excluded reports carry only F codes": true,
+  "I4[other_methods] sought - not retrieved = assessed": true,
+  "I5[other_methods] assessed - F1/F3 - F2 = studies": true,
+  "I6[other_methods] excluded reports carry only F codes": true,
+  "I7 coded included rows = studies included": true,
+  "I8 no 'registers' box used (no study registers searched)": true
+ }
+}

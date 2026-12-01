@@ -3,7 +3,7 @@
 **Ryandra Narlan** — independent researcher
 
 > **Status: working draft v0.1 (1 December 2026). Not peer-reviewed.**
-> - *Novelty.* No original contribution is claimed. Originality claims are frozen until a systematic literature review is complete (decision D-002).
+> - *Novelty.* No original contribution is claimed. A PRISMA 2020 prior-art review (SLR-P1, `literature/slr/paper-I/`, provisional pending second-reviewer verification) found exact or partial prior art for every component; the required attributions are listed in §6 of the SLR report and will be incorporated in v0.2 (decision D-002).
 > - *Evidence.* Every result is labelled with its research status and linked to a registered claim (`claims/claim_registry.csv`) and to an executable notebook.
 > - *Data.* All computational evidence is synthetic.
 > - *AI assistance.* Prepared with AI assistance (Claude); derivations and code have been executed and audited internally but not independently replicated.

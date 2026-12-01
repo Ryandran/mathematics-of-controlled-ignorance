@@ -1,0 +1,846 @@
+[
+ {
+  "sid": "DB001",
+  "rid": "W4391010918",
+  "title": "An optimal recovery formulation of data assimilation in haemodynamics",
+  "year": "2023",
+  "source": "database"
+ },
+ {
+  "sid": "DB004",
+  "rid": "W2291877838",
+  "title": "Data Assimilation in Reduced Modeling",
+  "year": "2017",
+  "source": "database"
+ },
+ {
+  "sid": "DB008",
+  "rid": "W2313033537",
+  "title": "Optimal recovery",
+  "year": "2004",
+  "source": "database"
+ },
+ {
+  "sid": "DB011",
+  "rid": "W2051233057",
+  "title": "Optimal recovery of multivariate contractions",
+  "year": "1986",
+  "source": "database"
+ },
+ {
+  "sid": "DB012",
+  "rid": "W7208741296",
+  "title": "Lipschitz Extension Initialization for Moving Least Squares Reconstruction from Sparse Irregular Samples",
+  "year": "2026",
+  "source": "database"
+ },
+ {
+  "sid": "DB014",
+  "rid": "W4414850627",
+  "title": "Optimal Recovery Meets Minimax Estimation",
+  "year": "2025",
+  "source": "database"
+ },
+ {
+  "sid": "DB016",
+  "rid": "W7141011836",
+  "title": "Nonlinear optimal recovery in Hilbert spaces",
+  "year": "2026",
+  "source": "database"
+ },
+ {
+  "sid": "DB017",
+  "rid": "W1972328087",
+  "title": "Sensor deployment optimization based on optimal recovery interpolation",
+  "year": "2011",
+  "source": "database"
+ },
+ {
+  "sid": "DB018",
+  "rid": "W4225013356",
+  "title": "Learning from non-random data in Hilbert spaces: an optimal recovery perspective",
+  "year": "2022",
+  "source": "database"
+ },
+ {
+  "sid": "DB020",
+  "rid": "W4385220209",
+  "title": "Full recovery from point values: an optimal algorithm for Chebyshev approximability prior",
+  "year": "2023",
+  "source": "database"
+ },
+ {
+  "sid": "DB033",
+  "rid": "W1554388601",
+  "title": "Deterministic and Stochastic Error Bounds in Numerical Analysis",
+  "year": "1988",
+  "source": "database"
+ },
+ {
+  "sid": "DB036",
+  "rid": "W2167768422",
+  "title": "Algorithms for Lipschitz Learning on Graphs",
+  "year": "2015",
+  "source": "database"
+ },
+ {
+  "sid": "DB037",
+  "rid": "W7124470832",
+  "title": "Learning the maximum of a H\u00f6lder function from inexact data",
+  "year": "2026",
+  "source": "database"
+ },
+ {
+  "sid": "DB038",
+  "rid": "W2129044768",
+  "title": "IBC: A Working Tool for Robust Parametric Identification",
+  "year": "1992",
+  "source": "database"
+ },
+ {
+  "sid": "DB039",
+  "rid": "W2806479010",
+  "title": "Computing a Quantity of Interest from Observational Data",
+  "year": "2018",
+  "source": "database"
+ },
+ {
+  "sid": "DB040",
+  "rid": "W2077163234",
+  "title": "Conditionally optimal algorithms and estimation of reduced order models",
+  "year": "1988",
+  "source": "database"
+ },
+ {
+  "sid": "DB043",
+  "rid": "W2010465428",
+  "title": "The Error in Linear Interpolation at the Vertices of a Simplex",
+  "year": "1998",
+  "source": "database"
+ },
+ {
+  "sid": "DB046",
+  "rid": "W1820164671",
+  "title": "Linear Information",
+  "year": "2008",
+  "source": "database"
+ },
+ {
+  "sid": "DB050",
+  "rid": "W4390266329",
+  "title": "On the power of iid information for linear approximation",
+  "year": "2023",
+  "source": "database"
+ },
+ {
+  "sid": "DB056",
+  "rid": "W1567043501",
+  "title": "Optimal and suboptimal \u210b/sub 2/ and \u210b/sub \u221e/ estimators for set membership identification",
+  "year": "2002",
+  "source": "database"
+ },
+ {
+  "sid": "DB058",
+  "rid": "W2797553966",
+  "title": "Greedy Algorithms for Optimal Measurements Selection in State Estimation Using Reduced Models",
+  "year": "2018",
+  "source": "database"
+ },
+ {
+  "sid": "DB059",
+  "rid": "W4391927908",
+  "title": "Optimal learning",
+  "year": "2024",
+  "source": "database"
+ },
+ {
+  "sid": "DB061",
+  "rid": "W4295343755",
+  "title": "Optimal Learning",
+  "year": "2022",
+  "source": "database"
+ },
+ {
+  "sid": "DB062",
+  "rid": "W7214526937",
+  "title": "Prediction Error from Incomplete Measurements",
+  "year": "2026",
+  "source": "database"
+ },
+ {
+  "sid": "DB065",
+  "rid": "W4234900207",
+  "title": "Tractability of Multivariate Problems",
+  "year": "2009",
+  "source": "database"
+ },
+ {
+  "sid": "DB066",
+  "rid": "W7225841937",
+  "title": "\u041d\u0430\u0441\u043a\u043e\u043b\u044c\u043a\u043e \u043f\u043e\u043b\u0435\u0437\u043d\u044b \u0430\u0434\u0430\u043f\u0442\u0438\u0432\u043d\u044b\u0435 \u0430\u043b\u0433\u043e\u0440\u0438\u0442\u043c\u044b \u0434\u043b\u044f \u0430\u043f\u043f\u0440\u043e\u043a\u0441\u0438\u043c\u0430\u0446\u0438\u0438 \u0444\u0443\u043d\u043a\u0446\u0438\u0439?",
+  "year": "2026",
+  "source": "database"
+ },
+ {
+  "sid": "DB080",
+  "rid": "W1573580811",
+  "title": "Generalized interpolation",
+  "year": "2004",
+  "source": "database"
+ },
+ {
+  "sid": "DB091",
+  "rid": "W4311866225",
+  "title": "Regret analysis of the Piyavskii-Shubert algorithm for global Lipschitz optimization",
+  "year": "2020",
+  "source": "database"
+ },
+ {
+  "sid": "DB092",
+  "rid": "W2597082880",
+  "title": "Global optimization of Lipschitz functions",
+  "year": "2017",
+  "source": "database"
+ },
+ {
+  "sid": "DB093",
+  "rid": "W7138933953",
+  "title": "ECPv2: Fast, Efficient, and Scalable Global Optimization of Lipschitz Functions",
+  "year": "2026",
+  "source": "database"
+ },
+ {
+  "sid": "DB094",
+  "rid": "W3166533860",
+  "title": "Instance-Dependent Bounds for Zeroth-order Lipschitz Optimization with Error Certificates",
+  "year": "2021",
+  "source": "database"
+ },
+ {
+  "sid": "DB095",
+  "rid": "W7233692287",
+  "title": "Every Call is Precious: Global Optimization of Black-Box Functions with Unknown Lipschitz Constants",
+  "year": "2025",
+  "source": "database"
+ },
+ {
+  "sid": "DB096",
+  "rid": "W4407248345",
+  "title": "Every Call is Precious for Global Optimization of Black Box Functions with Unknown Lipschitz Constants",
+  "year": "2025",
+  "source": "database"
+ },
+ {
+  "sid": "DB101",
+  "rid": "W4318756432",
+  "title": "The Sample Complexities of Global Lipschitz Optimization",
+  "year": "2021",
+  "source": "database"
+ },
+ {
+  "sid": "DB103",
+  "rid": "W7225218253",
+  "title": "On the sample complexity of Lipschitz constant estimation",
+  "year": "2023",
+  "source": "database"
+ },
+ {
+  "sid": "DB119",
+  "rid": "W7204873719",
+  "title": "End-to-End Prediction-to-Decision Certificates for Inverse Design with Vector-Valued Response Surfaces",
+  "year": "2026",
+  "source": "database"
+ },
+ {
+  "sid": "DB139",
+  "rid": "W7201855433",
+  "title": "An Exact Solution of the Two-Ball Multi-Look Search Game with Three Boxes and Heterogeneous Costs",
+  "year": "2026",
+  "source": "database"
+ },
+ {
+  "sid": "DB154",
+  "rid": "W1632065743",
+  "title": "A Caching Game with Infinitely Divisible Hidden Material",
+  "year": "2015",
+  "source": "database"
+ },
+ {
+  "sid": "DB181",
+  "rid": "W7221057150",
+  "title": "Targeted search shows that random-device testing underestimates worst-case error in a simulated wave-based neural operator",
+  "year": "2026",
+  "source": "database"
+ },
+ {
+  "sid": "DB187",
+  "rid": "W7170132150",
+  "title": "Sound Probabilistic Safety Bounds for Large Language Models",
+  "year": "2026",
+  "source": "database"
+ },
+ {
+  "sid": "DB191",
+  "rid": "W7225326678",
+  "title": "Risk Control Certifies Rates, Not Magnitudes: An Audit of Selective Fetal Biometry",
+  "year": "2026",
+  "source": "database"
+ },
+ {
+  "sid": "DB204",
+  "rid": "W7153632571",
+  "title": "Stopping Rules for AI Deployment Evaluation: A Dual-Lane Rate-Bounded and Saturation-Aware Method",
+  "year": "2026",
+  "source": "database"
+ },
+ {
+  "sid": "DB223",
+  "rid": "W4404993679",
+  "title": "Design of risk-based surveillance to demonstrate absence of Phytophthora agathidicida in New Zealand kauri forests",
+  "year": "2024",
+  "source": "database"
+ },
+ {
+  "sid": "DB227",
+  "rid": "W2055766171",
+  "title": "When is the absence of evidence, evidence of absence? Use of equivalence-based analyses in genetic epidemiology and a conclusion for the KIF1B rs10492972*C allelic association in multiple sclerosis",
+  "year": "2011",
+  "source": "database"
+ },
+ {
+  "sid": "DB243",
+  "rid": "W7234660404",
+  "title": "Scenario tree risk analysis of zero detections and the eradication of yellow crazy ant (Anoplolepis Gracilipes (Smith)), in New South Wales, Australia",
+  "year": "2011",
+  "source": "database"
+ },
+ {
+  "sid": "DB265",
+  "rid": "W3209236531",
+  "title": "Use of scenario tree modelling to plan freedom from infection surveillance: Mycoplasma bovis in New Zealand",
+  "year": "2021",
+  "source": "database"
+ },
+ {
+  "sid": "DB272",
+  "rid": "W7204146338",
+  "title": "Project VACANCY: A Vacancy Atlas of the Solar Neighbourhood \u2014 Star-by-Star, Technology-Band-Conditional Upper Bounds on Occupation",
+  "year": "2026",
+  "source": "database"
+ },
+ {
+  "sid": "DB319",
+  "rid": "W2417049100",
+  "title": "Global optimization with unknown Lipschitz constant",
+  "year": "2005",
+  "source": "database"
+ },
+ {
+  "sid": "DB356",
+  "rid": "W630922123",
+  "title": "How to Take Into Account Model Inaccuracy When Estimating the Uncertainty of the Result of Data Processing",
+  "year": "2016",
+  "source": "database"
+ },
+ {
+  "sid": "DB357",
+  "rid": "W2514321512",
+  "title": "How to Take Into Account Model Inaccuracy When Estimating the Uncertainty of the Result of Data Processing",
+  "year": "2015",
+  "source": "database"
+ },
+ {
+  "sid": "DB381",
+  "rid": "W4290055968",
+  "title": "Conformal Risk Control",
+  "year": "2024",
+  "source": "database"
+ },
+ {
+  "sid": "DB382",
+  "rid": "W7207623466",
+  "title": "Finite-sample Testing of Average Out-of-specification-rate Claims: A Learn-then-test Framework for Design-space Candidates",
+  "year": "2026",
+  "source": "database"
+ },
+ {
+  "sid": "DB383",
+  "rid": "W7127929682",
+  "title": "Anytime-Valid Conformal Risk Control",
+  "year": "2026",
+  "source": "database"
+ },
+ {
+  "sid": "DB390",
+  "rid": "W7225298412",
+  "title": "TeleRadShift: Worst-Group Conformal Risk Control for Safe VLM Triage Under Telemedicine Acquisition Shift",
+  "year": "2026",
+  "source": "database"
+ },
+ {
+  "sid": "DB394",
+  "rid": "W7225468631",
+  "title": "StreamLTT: Risk Certification for Policy Selection under Stream Dependence",
+  "year": "2026",
+  "source": "database"
+ },
+ {
+  "sid": "DB417",
+  "rid": "W34248321",
+  "title": "Worst-Case Identification under Binary-Valued Observations",
+  "year": "2010",
+  "source": "database"
+ },
+ {
+  "sid": "DB418",
+  "rid": "W170482560",
+  "title": "Estimation Error Bounds: Including Unmodeled Dynamics",
+  "year": "2010",
+  "source": "database"
+ },
+ {
+  "sid": "DB419",
+  "rid": "W2015306396",
+  "title": "Updating under unknown unknowns: An extension of Bayes\u2019 rule",
+  "year": "2008",
+  "source": "database"
+ },
+ {
+  "sid": "DB421",
+  "rid": "W3213934907",
+  "title": "Unintended Behavior in Learning-Enabled Systems: Detecting the Unknown Unknowns",
+  "year": "2021",
+  "source": "database"
+ },
+ {
+  "sid": "DB434",
+  "rid": "W1486709476",
+  "title": "H/sub \u221e/ identification and model quality evaluation",
+  "year": "1997",
+  "source": "database"
+ },
+ {
+  "sid": "DB435",
+  "rid": "W1995551864",
+  "title": "Necessary and sufficient conditions for robust identification of uncertain LTI systems",
+  "year": "2004",
+  "source": "database"
+ },
+ {
+  "sid": "DB452",
+  "rid": "W1489268493",
+  "title": "Pointwise Bias Error Bounds for Response Surface Approximations and Min-Max Bias Design",
+  "year": "2004",
+  "source": "database"
+ },
+ {
+  "sid": "DB453",
+  "rid": "W2026525497",
+  "title": "Pointwise Bias Error Bounds and Min-Max Design for Response Surface Approximations",
+  "year": "2005",
+  "source": "database"
+ },
+ {
+  "sid": "DB467",
+  "rid": "W2038478675",
+  "title": "Optimal sample size for probability of detection curves",
+  "year": "2013",
+  "source": "database"
+ },
+ {
+  "sid": "DB468",
+  "rid": "W2932205402",
+  "title": "NDE flaw detectability size estimation using smaller number of hit-miss data-points",
+  "year": "2019",
+  "source": "database"
+ },
+ {
+  "sid": "DB469",
+  "rid": "W2606768309",
+  "title": "Optimizing probability of detection point estimate demonstration",
+  "year": "2017",
+  "source": "database"
+ },
+ {
+  "sid": "DB470",
+  "rid": "W2505493474",
+  "title": "Design of Experiments for Validating Probability of Detection Capability of NDT Systems and for Qualification of Inspectors",
+  "year": "2009",
+  "source": "database"
+ },
+ {
+  "sid": "DB473",
+  "rid": "W4224286716",
+  "title": "Assessing risk due to small sample size in probability of detection analysis using tolerance intervals",
+  "year": "2022",
+  "source": "database"
+ },
+ {
+  "sid": "DB478",
+  "rid": "W2212787256",
+  "title": "Derivation and use of probability of detection curves in the nuclear industry",
+  "year": "2010",
+  "source": "database"
+ },
+ {
+  "sid": "DB481",
+  "rid": "W2242315018",
+  "title": "ENIQ TGR Technical Document - Probability of Detection Curves: derivation and uses for Risk-Informed In-Service Inspection Applications",
+  "year": "2010",
+  "source": "database"
+ },
+ {
+  "sid": "DB483",
+  "rid": "W1987781401",
+  "title": "Virtual Inspection: Optimum Sample Size for POD Experiment",
+  "year": "2002",
+  "source": "database"
+ },
+ {
+  "sid": "DB493",
+  "rid": "W2020274985",
+  "title": "Quantifying performance of mine detectors with fewer than 10,000 targets",
+  "year": "1997",
+  "source": "database"
+ },
+ {
+  "sid": "DB494",
+  "rid": "W5897485",
+  "title": "Reliability of nondestructive inspection",
+  "year": "1984",
+  "source": "database"
+ },
+ {
+  "sid": "DB497",
+  "rid": "W2979249584",
+  "title": "Statistical Model Checking",
+  "year": "2019",
+  "source": "database"
+ },
+ {
+  "sid": "DB498",
+  "rid": "W2983704236",
+  "title": "Sequential Schemes for Frequentist Estimation of Properties in Statistical Model Checking",
+  "year": "2019",
+  "source": "database"
+ },
+ {
+  "sid": "DB499",
+  "rid": "W2745298207",
+  "title": "Sequential Schemes for Frequentist Estimation of Properties in Statistical Model Checking",
+  "year": "2017",
+  "source": "database"
+ },
+ {
+  "sid": "DB500",
+  "rid": "W194475349",
+  "title": "Confidence Bounds for Statistical Model Checking of Probabilistic Hybrid Systems",
+  "year": "2012",
+  "source": "database"
+ },
+ {
+  "sid": "DB508",
+  "rid": "W1802869730",
+  "title": "Optimal Uncertainty Quantification",
+  "year": "2013",
+  "source": "database"
+ },
+ {
+  "sid": "DB509",
+  "rid": "W2150111299",
+  "title": "Convex Optimal Uncertainty Quantification",
+  "year": "2015",
+  "source": "database"
+ },
+ {
+  "sid": "DB510",
+  "rid": "W2046494865",
+  "title": "Optimal uncertainty quantification with model uncertainty and legacy data",
+  "year": "2014",
+  "source": "database"
+ },
+ {
+  "sid": "DB512",
+  "rid": "W2147165940",
+  "title": "Optimal uncertainty quantification for legacy data observations of Lipschitz functions",
+  "year": "2013",
+  "source": "database"
+ },
+ {
+  "sid": "DB513",
+  "rid": "W2117724317",
+  "title": "Optimal Uncertainty Quantification via Convex Optimization and Relaxation",
+  "year": "2013",
+  "source": "database"
+ },
+ {
+  "sid": "DB519",
+  "rid": "W1986622613",
+  "title": "Optimal Uncertainty Quantification: Distributional Robustness Versus Bayesian Brittleness",
+  "year": "2013",
+  "source": "database"
+ },
+ {
+  "sid": "DB543",
+  "rid": "W4211134204",
+  "title": "Toward Machine Wald",
+  "year": "2017",
+  "source": "database"
+ },
+ {
+  "sid": "DB544",
+  "rid": "W3011979410",
+  "title": "Optimal Bounds on Nonlinear Partial Differential Equations in Model Certification, Validation, and Experiment Design",
+  "year": "2020",
+  "source": "database"
+ },
+ {
+  "sid": "DB546",
+  "rid": "W1735547334",
+  "title": "Toward Machine Wald",
+  "year": "2015",
+  "source": "database"
+ },
+ {
+  "sid": "DB547",
+  "rid": "W3038124692",
+  "title": "Machine Wald",
+  "year": "2015",
+  "source": "database"
+ },
+ {
+  "sid": "DB548",
+  "rid": "W1824257344",
+  "title": "Brittleness of Bayesian inference and new Selberg formulas",
+  "year": "2015",
+  "source": "database"
+ },
+ {
+  "sid": "DB552",
+  "rid": "W3212040429",
+  "title": "Accounting for Gaussian Process Imprecision in Bayesian Optimization",
+  "year": "2022",
+  "source": "database"
+ },
+ {
+  "sid": "DB561",
+  "rid": "W2074334869",
+  "title": "Target intersection probabilities for parallel-line and continuous-grid types of search",
+  "year": "1977",
+  "source": "database"
+ },
+ {
+  "sid": "DB562",
+  "rid": "W2998860909",
+  "title": "Risk Reduction in Line Grid Search for Elliptical Targets",
+  "year": "2020",
+  "source": "database"
+ },
+ {
+  "sid": "DB564",
+  "rid": "W2549951438",
+  "title": "Monte Carlo tests of the ELIPGRID-PC algorithm",
+  "year": "1995",
+  "source": "database"
+ },
+ {
+  "sid": "OM01",
+  "rid": "W2047942408",
+  "title": "The optimal recovery of smooth functions",
+  "year": 1976,
+  "source": "other methods",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "sid": "OM02",
+  "rid": "W1543241987",
+  "title": "A Survey of Optimal Recovery",
+  "year": 1977,
+  "source": "other methods",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "sid": "OM03",
+  "rid": "W2032959789",
+  "title": "When is nonadaptive information as powerful as adaptive information?",
+  "year": 1984,
+  "source": "other methods",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "sid": "OM04",
+  "rid": "W1896002532",
+  "title": "Optimal estimation theory for dynamic systems with set membership uncertainty",
+  "year": 1991,
+  "source": "other methods",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "sid": "OM05",
+  "rid": "W285472548",
+  "title": "Minimax Models in the Theory of Numerical Methods",
+  "year": 1992,
+  "source": "other methods",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "sid": "OM06",
+  "rid": "W1501957312",
+  "title": "The Theory of Search Games and Rendezvous",
+  "year": 2003,
+  "source": "other methods",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "sid": "OM07",
+  "rid": "W2034215483",
+  "title": "On nonparametric confidence intervals",
+  "year": 1997,
+  "source": "other methods",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "sid": "OM08",
+  "rid": "W2222155463",
+  "title": "Demonstrating freedom from disease using multiple complex data sources",
+  "year": 2007,
+  "source": "other methods",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "sid": "OM09",
+  "rid": "W3118640283",
+  "title": "Distribution-free, Risk-controlling Prediction Sets",
+  "year": 2021,
+  "source": "other methods",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "sid": "OM10",
+  "rid": "W4410803261",
+  "title": "Learn then test: Calibrating predictive algorithms to achieve risk control",
+  "year": 2025,
+  "source": "other methods",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "sid": "OM11",
+  "rid": "W1973333099",
+  "title": "Bayesian Calibration of Computer Models",
+  "year": 2001,
+  "source": "other methods",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "sid": "OM12",
+  "rid": "W609333003",
+  "title": "Info-Gap Decision Theory: Decisions Under Severe Uncertainty",
+  "year": 2006,
+  "source": "other methods",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "sid": "OM13",
+  "rid": "W2052725501",
+  "title": "Estimation of the Lipschitz constant of a function",
+  "year": 1996,
+  "source": "other methods",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "sid": "OM14",
+  "rid": "W3157949100",
+  "title": "Practical and Rigorous Uncertainty Bounds for Gaussian Process Regression",
+  "year": 2021,
+  "source": "other methods",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "sid": "OM15",
+  "rid": "W3212710183",
+  "title": "Misspecified Gaussian Process Bandit Optimization",
+  "year": 2021,
+  "source": "other methods",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "sid": "OM16",
+  "rid": "W3035032733",
+  "title": "Convergence Guarantees for Gaussian Process Means With Misspecified Likelihoods and Smoothness",
+  "year": 2020,
+  "source": "other methods",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "sid": "OM17",
+  "rid": "W2880842812",
+  "title": "Gaussian Processes and Kernel Methods: A Review on Connections and Equivalences",
+  "year": 2018,
+  "source": "other methods",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "sid": "OM18",
+  "rid": "W1505043854",
+  "title": "Noisy Information and Computational Complexity",
+  "year": 1996,
+  "source": "other methods",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "sid": "OM19",
+  "rid": "W2093012377",
+  "title": "Multiparameter Hypothesis Testing and Acceptance Sampling",
+  "year": 1982,
+  "source": "other methods",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "sid": "OM20",
+  "rid": "W3030671780",
+  "title": "Time-uniform, nonparametric, nonasymptotic confidence sequences",
+  "year": 2021,
+  "source": "other methods",
+  "route": "known-item seed (named in Paper I draft or preliminary work)"
+ },
+ {
+  "sid": "OM21",
+  "rid": "W3093462384",
+  "title": "A Lipschitz Matrix for Parameter Reduction in Computational Science",
+  "year": 2021,
+  "source": "other methods",
+  "route": "web search / citation chasing"
+ },
+ {
+  "sid": "OM22",
+  "rid": "W657644399",
+  "title": "Geometric games and their applications",
+  "year": 1983,
+  "source": "other methods",
+  "route": "web search / citation chasing"
+ },
+ {
+  "sid": "OM23",
+  "rid": "W2314201507",
+  "title": "The Effectiveness of Subsurface Testing: A Simulation Approach",
+  "year": 1988,
+  "source": "other methods",
+  "route": "web search / citation chasing"
+ },
+ {
+  "sid": "OM24",
+  "rid": "W2023535132",
+  "title": "Measuring the probability of patch detection for four spatial sampling designs",
+  "year": 1993,
+  "source": "other methods",
+  "route": "web search / citation chasing"
+ },
+ {
+  "sid": "OM25",
+  "rid": "W2502167377",
+  "title": "Probability Tables for Locating Elliptical Underground Masses with a Rectangular Grid",
+  "year": 1965,
+  "source": "other methods",
+  "route": "web search / citation chasing"
+ }
+]

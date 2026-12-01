@@ -1,0 +1,106 @@
+[
+ {
+  "strand": "S01",
+  "query": "(\"optimal recovery\" OR \"information-based complexity\" OR \"Lipschitz extension\" OR \"McShane extension\" OR \"Whitney extension\" OR \"Chebyshev radius\") AND (\"function values\" OR \"point evaluations\" OR \"point values\" OR \"scattered data\" OR \"covering radius\" OR \"fill distance\" OR \"dispersion\" OR \"worst-case error\" OR \"data assimilation\" OR \"model class\")",
+  "date": "2026-12-02",
+  "request_url_first_page": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"optimal+recovery\"+OR+\"information-based+complexity\"+OR+\"Lipschitz+extension\"+OR+\"McShane+extension\"+OR+\"Whitney+extension\"+OR+\"Chebyshev+radius\")+AND+(\"function+values\"+OR+\"point+evaluations\"+OR+\"point+values\"+OR+\"scattered+data\"+OR+\"covering+radius\"+OR+\"fill+distance\"+OR+\"dispersion\"+OR+\"worst-case+error\"+OR+\"data+assimilation\"+OR+\"model+class\")&per-page=200&cursor=*",
+  "n_reported": 90,
+  "n_downloaded": 90
+ },
+ {
+  "strand": "S02",
+  "query": "Lipschitz AND (\"global optimization\" OR Piyavskii OR Shubert) AND (certificate OR certified OR guarantee OR \"stopping rule\" OR \"upper bound on the maximum\")",
+  "date": "2026-12-02",
+  "request_url_first_page": "https://api.openalex.org/works?filter=title_and_abstract.search:Lipschitz+AND+(\"global+optimization\"+OR+Piyavskii+OR+Shubert)+AND+(certificate+OR+certified+OR+guarantee+OR+\"stopping+rule\"+OR+\"upper+bound+on+the+maximum\")&per-page=200&cursor=*",
+  "n_reported": 48,
+  "n_downloaded": 48
+ },
+ {
+  "strand": "S03",
+  "query": "(\"hidden target\" OR \"undetected target\" OR \"missed detection\" OR \"search game\" OR \"hide-and-seek\" OR \"hider\") AND (minimax OR \"worst-case\" OR \"randomized strategy\") AND (sampling OR inspection OR \"point observations\" OR \"search effort\")",
+  "date": "2026-12-02",
+  "request_url_first_page": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"hidden+target\"+OR+\"undetected+target\"+OR+\"missed+detection\"+OR+\"search+game\"+OR+\"hide-and-seek\"+OR+\"hider\")+AND+(minimax+OR+\"worst-case\"+OR+\"randomized+strategy\")+AND+(sampling+OR+inspection+OR+\"point+observations\"+OR+\"search+effort\")&per-page=200&cursor=*",
+  "n_reported": 42,
+  "n_downloaded": 42
+ },
+ {
+  "strand": "S04",
+  "query": "(\"Clopper-Pearson\" OR \"binomial confidence\" OR \"intersection-union\") AND (certification OR verification OR validation) AND (scenario OR \"worst-case\" OR \"miss probability\" OR \"failure probability\")",
+  "date": "2026-12-02",
+  "request_url_first_page": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"Clopper-Pearson\"+OR+\"binomial+confidence\"+OR+\"intersection-union\")+AND+(certification+OR+verification+OR+validation)+AND+(scenario+OR+\"worst-case\"+OR+\"miss+probability\"+OR+\"failure+probability\")&per-page=200&cursor=*",
+  "n_reported": 40,
+  "n_downloaded": 40
+ },
+ {
+  "strand": "S05",
+  "query": "(\"evidence of absence\" OR \"proof of absence\" OR \"probability of absence\" OR \"certify absence\" OR \"demonstrating absence\") AND (bound OR guarantee OR \"upper limit\" OR \"confidence\") AND (sampling OR survey OR inspection OR observations)",
+  "date": "2026-12-02",
+  "request_url_first_page": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"evidence+of+absence\"+OR+\"proof+of+absence\"+OR+\"probability+of+absence\"+OR+\"certify+absence\"+OR+\"demonstrating+absence\")+AND+(bound+OR+guarantee+OR+\"upper+limit\"+OR+\"confidence\")+AND+(sampling+OR+survey+OR+inspection+OR+observations)&per-page=200&cursor=*",
+  "n_reported": 100,
+  "n_downloaded": 100
+ },
+ {
+  "strand": "S06",
+  "query": "(\"Lipschitz constant\" OR \"noise level\" OR \"smoothness constant\") AND (misspecified OR misspecification OR \"unknown Lipschitz\" OR \"overestimated\" OR \"underestimated\") AND (bound OR certificate OR \"confidence band\" OR guarantee)",
+  "date": "2026-12-02",
+  "request_url_first_page": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"Lipschitz+constant\"+OR+\"noise+level\"+OR+\"smoothness+constant\")+AND+(misspecified+OR+misspecification+OR+\"unknown+Lipschitz\"+OR+\"overestimated\"+OR+\"underestimated\")+AND+(bound+OR+certificate+OR+\"confidence+band\"+OR+guarantee)&per-page=200&cursor=*",
+  "n_reported": 65,
+  "n_downloaded": 65
+ },
+ {
+  "strand": "S07",
+  "query": "(\"risk-controlling prediction\" OR \"conformal risk control\" OR \"learn then test\" OR \"Learn-then-Test\") AND (\"worst-case\" OR \"family-wise\" OR \"multiple testing\" OR \"distribution shift\" OR \"multiple environments\" OR \"maximum risk\")",
+  "date": "2026-12-02",
+  "request_url_first_page": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"risk-controlling+prediction\"+OR+\"conformal+risk+control\"+OR+\"learn+then+test\"+OR+\"Learn-then-Test\")+AND+(\"worst-case\"+OR+\"family-wise\"+OR+\"multiple+testing\"+OR+\"distribution+shift\"+OR+\"multiple+environments\"+OR+\"maximum+risk\")&per-page=200&cursor=*",
+  "n_reported": 35,
+  "n_downloaded": 35
+ },
+ {
+  "strand": "S08",
+  "query": "(\"model discrepancy\" OR \"model inadequacy\" OR \"missing physics\" OR \"unmodeled dynamics\" OR \"unknown unknowns\") AND (\"worst-case\" OR certificate OR \"guaranteed bound\" OR \"rigorous bound\") AND (observations OR data OR measurements)",
+  "date": "2026-12-02",
+  "request_url_first_page": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"model+discrepancy\"+OR+\"model+inadequacy\"+OR+\"missing+physics\"+OR+\"unmodeled+dynamics\"+OR+\"unknown+unknowns\")+AND+(\"worst-case\"+OR+certificate+OR+\"guaranteed+bound\"+OR+\"rigorous+bound\")+AND+(observations+OR+data+OR+measurements)&per-page=200&cursor=*",
+  "n_reported": 52,
+  "n_downloaded": 52
+ },
+ {
+  "strand": "S09",
+  "query": "(\"probability of detection\" OR \"a90/95\" OR \"POD curve\") AND (demonstration OR certification OR qualification) AND (\"hit/miss\" OR \"hit-miss\" OR binomial OR \"sample size\")",
+  "date": "2026-12-02",
+  "request_url_first_page": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"probability+of+detection\"+OR+\"a90%2F95\"+OR+\"POD+curve\")+AND+(demonstration+OR+certification+OR+qualification)+AND+(\"hit%2Fmiss\"+OR+\"hit-miss\"+OR+binomial+OR+\"sample+size\")&per-page=200&cursor=*",
+  "n_reported": 30,
+  "n_downloaded": 30
+ },
+ {
+  "strand": "S10",
+  "query": "\"statistical model checking\" AND (\"Clopper-Pearson\" OR \"confidence interval\" OR \"Chernoff\") AND (\"rare\" OR \"worst-case\" OR \"failure probability\" OR \"guarantee\")",
+  "date": "2026-12-02",
+  "request_url_first_page": "https://api.openalex.org/works?filter=title_and_abstract.search:\"statistical+model+checking\"+AND+(\"Clopper-Pearson\"+OR+\"confidence+interval\"+OR+\"Chernoff\")+AND+(\"rare\"+OR+\"worst-case\"+OR+\"failure+probability\"+OR+\"guarantee\")&per-page=200&cursor=*",
+  "n_reported": 12,
+  "n_downloaded": 12
+ },
+ {
+  "strand": "S11",
+  "query": "\"optimal uncertainty quantification\" OR ((\"info-gap\" OR \"information-gap\") AND (\"unknown unknowns\" OR \"severe uncertainty\" OR \"model uncertainty\") AND (certification OR \"robustness function\") AND (bound OR \"worst-case\"))",
+  "date": "2026-12-02",
+  "request_url_first_page": "https://api.openalex.org/works?filter=title_and_abstract.search:\"optimal+uncertainty+quantification\"+OR+((\"info-gap\"+OR+\"information-gap\")+AND+(\"unknown+unknowns\"+OR+\"severe+uncertainty\"+OR+\"model+uncertainty\")+AND+(certification+OR+\"robustness+function\")+AND+(bound+OR+\"worst-case\"))&per-page=200&cursor=*",
+  "n_reported": 44,
+  "n_downloaded": 44
+ },
+ {
+  "strand": "S12",
+  "query": "(\"Gaussian process\" OR kernel) AND (\"uniform error bound\" OR \"frequentist uncertainty bound\" OR \"confidence bound\" OR \"uncertainty bound\") AND (misspecified OR misspecification OR \"unknown RKHS norm\" OR \"unknown Lipschitz constant\")",
+  "date": "2026-12-02",
+  "request_url_first_page": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"Gaussian+process\"+OR+kernel)+AND+(\"uniform+error+bound\"+OR+\"frequentist+uncertainty+bound\"+OR+\"confidence+bound\"+OR+\"uncertainty+bound\")+AND+(misspecified+OR+misspecification+OR+\"unknown+RKHS+norm\"+OR+\"unknown+Lipschitz+constant\")&per-page=200&cursor=*",
+  "n_reported": 9,
+  "n_downloaded": 9
+ },
+ {
+  "strand": "S13",
+  "query": "(\"hot spot\" OR \"hotspot\" OR \"hidden target\" OR \"elliptical target\" OR \"patch\" OR \"buried\") AND (\"grid sampling\" OR \"systematic sampling\" OR \"sampling grid\" OR \"drilling pattern\" OR \"square grid\" OR \"shovel test\") AND (\"probability of detection\" OR \"probability of locating\" OR \"probability of missing\" OR \"detection probability\" OR \"probability of intersection\" OR \"intersection probability\")",
+  "date": "2026-12-02",
+  "request_url_first_page": "https://api.openalex.org/works?filter=title_and_abstract.search:(\"hot+spot\"+OR+\"hotspot\"+OR+\"hidden+target\"+OR+\"elliptical+target\"+OR+\"patch\"+OR+\"buried\")+AND+(\"grid+sampling\"+OR+\"systematic+sampling\"+OR+\"sampling+grid\"+OR+\"drilling+pattern\"+OR+\"square+grid\"+OR+\"shovel+test\")+AND+(\"probability+of+detection\"+OR+\"probability+of+locating\"+OR+\"probability+of+missing\"+OR+\"detection+probability\"+OR+\"probability+of+intersection\"+OR+\"intersection+probability\")&per-page=200&cursor=*",
+  "n_reported": 6,
+  "n_downloaded": 6
+ }
+]

@@ -1,0 +1,138 @@
+1:INC:optimal-recovery formulation of state estimation from measurements
+2:E6:worst-case error of fuzzy approximators; different class/task
+3:E2:atmospheric flux inversion; application
+4:INC:optimal recovery / data assimilation with a model class; worst-case bounds
+5:E2:atmospheric flux inversion thesis; application
+6:E1:Chebyshev radius in Hamming space (coding)
+7:E6:worst-case errors of transport discretisations
+8:INC:optimal recovery monograph chapter
+9:E6:IBC for transport theory
+10:E2:haemodynamics data assimilation application
+11:INC:optimal recovery of multivariate contractions (Lipschitz-1 class)
+12:INC:Lipschitz extension for scattered-data reconstruction
+13:E1:'information-based complexity' used in ecology sense
+14:INC:optimal recovery vs minimax estimation from noisy point samples
+15:E6:multi-kernel interpolation theory
+16:INC:nonlinear optimal recovery
+17:INC:sensor placement via optimal-recovery interpolation
+18:INC:learning from non-random data; optimal recovery
+19:E6:recovery of mixed-derivative classes
+20:INC:recovery from point values with approximability prior
+21:E6:recovery of Besov/Sobolev classes on the sphere
+22:E1:seismic overtone recovery
+23:E6:recovery of W2r in L2
+24:E2:image super-resolution application
+25:E6:recovery of Peano-type functionals
+26:E3:Finnish
+27:E6:bandlimited recovery rates
+28:E2:variational DA and operator learning application
+29:E6:recovery of fractional-derivative classes
+30:E6:recovery in finite-element method
+31:E6:recovery of function and derivatives in Sobolev class
+32:E1:forensic ballistics
+33:INC:deterministic and stochastic error bounds (adaption, worst case)
+34:E6:lattice rules monograph
+35:E6:transport approximations
+36:INC:absolutely minimal Lipschitz extension on graphs
+37:INC:learning the maximum of a Holder function from inexact data
+38:INC:IBC for robust parametric identification (set-membership, worst case)
+39:INC:quantity of interest from observational data (optimal recovery)
+40:INC:conditionally optimal algorithms, worst-case estimation (set-membership)
+41:E6:L2 sampling numbers in RKHS
+42:E6:QMC integration in Sobolev spaces
+43:INC:error of linear interpolation at simplex vertices (worst case)
+44:E6:real-number model of computation
+45:E1:metrical task systems
+46:INC:Novak-Wozniakowski tractability vol. I (linear information, adaption)
+47:E3:Chinese
+48:E6:PINN error control
+49:E6:tractability of infinitely differentiable functions
+50:INC:power of iid random information in worst case
+51:E1:graph planning
+52:E6:kernel collocation for PDEs
+53:E1:conservation laws
+54:E1:optics
+55:E6:transport discretisation errors
+56:INC:optimal set-membership identification estimators
+57:E1:dental microbiology
+58:INC:greedy measurement selection for state estimation (worst-case)
+59:INC:optimal learning (worst-case recovery from data)
+60:E1:Darcy discretisation
+61:INC:optimal learning preprint
+62:INC:prediction-error bounds from incomplete measurements (preprint)
+63:E1:optics
+64:E2:source localisation application
+65:INC:tractability survey (worst case, dimension)
+66:INC:review of adaptive algorithms for function approximation
+67:E1:chemical engineering
+68:E1:drug delivery
+69:E1:geophysics
+70:E1:industrial hygiene
+71:E1:optics
+72:E6:randomised parametric integration
+73:E6:Korobov-class recovery
+74:E3:Ukrainian
+75:E1:materials
+76:E3:Portuguese
+77:E1:CFD medicine
+78:E1:flotation
+79:E6:tractability of high-dim approximation via MC
+80:INC:generalized interpolation (fill-distance error bounds)
+81:E1:petroleum
+82:E1:materials
+83:E1:chemistry
+84:E1:software self-improvement certification
+85:E1:petroleum
+86:E4:book review
+87:E6:Korobov tractability
+88:E6:moving-state reconstruction limits
+89:E6:Hermite-Birkhoff interpolation
+90:E4:abstract collection
+91:INC:Piyavskii-Shubert regret
+92:INC:global optimisation of Lipschitz functions (LIPO)
+93:INC:Lipschitz optimisation with unknown constant
+94:INC:certified Lipschitz optimisation (error certificates)
+95:INC:unknown Lipschitz constant optimisation
+96:INC:unknown Lipschitz constant optimisation (preprint)
+97:E6:partition algorithm
+98:E6:global optimisation thesis
+99:E2:extremum seeking application
+100:E6:direct search algorithm
+101:INC:sample complexity of certified Lipschitz optimisation
+102:E6:random embeddings
+103:INC:sample complexity of Lipschitz constant estimation
+104:E2:multirobot application
+105:E1:neural network landscape
+106:E1:neural network optimisation
+107:E6:branch and bound
+108:E6:simplicial partitioning
+109:E2:sinusoid fitting application
+110:E1:fuzzy optimisation
+111:E1:gradient descent
+112:E6:space-filling-curve optimisation
+113:E2:VQE application
+114:E2:phase stability application
+115:E6:Grassmannian random walks
+116:E2:QTL search application
+117:E2:MRI registration application
+118:E3:Russian
+119:INC:prediction-to-decision certificates
+120:E1:quantum echoes
+121:E2:registration application
+122:E1:neural network learning
+123:E1:neural networks
+124:E1:Lyapunov synthesis
+125:E2:sinusoid fitting
+126:E2:QTL detection application
+127:E6:consensus optimisation convergence
+128:E1:policy gradient
+129:E1:neural networks
+130:E1:hp-HGS strategy
+131:E2:Bayesian optimisation application
+132:E1:transport reasoning framework
+133:E1:reinforcement learning thesis
+134:E1:solver tuning
+135:E6:interval methods
+136:E2:parametric Markov models
+137:E1:fuzzy transform
+138:E1:stochastic dual dynamic programming

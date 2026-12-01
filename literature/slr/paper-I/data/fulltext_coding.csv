@@ -1,0 +1,47 @@
+sid,decision,f_code,community,claim_type,K1,K2,K3,K4,K5,K6,K7,K8,peer_reviewed,proof,setting_explicit,note
+DB004,include,,optimal recovery / data assimilation,amplitude,PP,,,,,,,PA,yes,yes,yes,worst-case recovery over a model class consistent with linear measurements (Hilbert setting)
+DB012,exclude,F1,scattered-data reconstruction,,,,,,,,,,no,no,partly,Lipschitz extension used as an initialiser; no bound on unobserved values
+DB014,include,,optimal recovery / minimax estimation,amplitude,PP,,,,,,,,no,yes,yes,worst-case and minimax rates from noisy point samples
+DB016,exclude,F1,optimal recovery,,,,,,,,,,yes,yes,yes,nonlinear recovery in Hilbert spaces; no mapping to K1-K8
+DB018,include,,optimal recovery / learning,reporting framework,PA,,,,,,,PA,yes,yes,yes,guarantees from model-class assumptions without random sampling
+DB020,include,,optimal recovery,amplitude,PP,PP,,,,,,,yes,yes,yes,optimal recovery from point values under an approximability model set; Chebyshev centre
+DB036,include,,graph learning,amplitude,,PA,,,,,,,yes,yes,yes,absolutely minimal Lipschitz extension from vertex values (no bound reported)
+DB037,include,,optimal recovery,amplitude,PE,PE,,,,,,,yes,yes,yes,locally/globally optimal estimation of max[f] for Holder/Lipschitz f from inexact point data via lower/upper envelopes; worst-case error over data sites
+DB050,include,,information-based complexity,detection,PA,,,,PA,,,,yes,yes,yes,power of iid random information in the worst-case setting
+DB059,include,,optimal recovery / learning,reporting framework,PP,,,,,,,PA,yes,yes,yes,optimal learning as optimal recovery over a model class (journal version)
+DB061,additional report,F2,optimal recovery / learning,,,,,,,,,,no,yes,yes,preprint of DB059
+DB091,include,,Lipschitz global optimisation,amplitude,PP,PP,,,,,,,no,yes,yes,Piyavskii-Shubert upper-envelope proxy and its error bounds
+DB092,include,,Lipschitz global optimisation,amplitude,,PA,,PA,,,,,yes,yes,yes,consistency over Lipschitz class; potential maximisers consistent with data
+DB093,include,,Lipschitz global optimisation,sensitivity,,,,,,,PA,,yes,yes,yes,optimisation with unknown Lipschitz constant
+DB094,include,,Lipschitz global optimisation,amplitude,PP,PP,,,,,,,yes,yes,yes,error certificates that must hold for every L-Lipschitz function; sample complexity of certification
+DB095,include,,Lipschitz global optimisation,sensitivity,,,,,,,PA,,yes,yes,yes,unknown Lipschitz constant (conference version)
+DB096,additional report,F2,Lipschitz global optimisation,,,,,,,,,,no,yes,yes,preprint of DB095
+DB103,include,,Lipschitz learning,sensitivity,,,,PP,,,PA,,yes,yes,yes,sample-complexity lower bounds for estimating a Lipschitz constant from samples
+DB139,include,,search games,detection,,,,,PA,,,,no,yes,yes,discrete hider-searcher game with worst-case cost
+DB154,include,,search games,detection,,,,,PA,,,,yes,yes,yes,caching game; geometric (Ruckle) interpretation
+DB181,include,,ML hardware validation,statistical certificate,,,,PA,,PA,,,no,no,partly,random-sample validation underestimates worst-case error found by targeted search
+DB187,include,,ML safety,statistical certificate,,,,,,PP,,,no,yes,yes,Clopper-Pearson PAC bounds on a failure probability (single scenario)
+DB191,include,,risk control audit,reporting framework,,,,,,,,PA,no,no,yes,distinguishes certified rates from magnitudes of error
+DB381,include,,conformal risk control,statistical certificate,,,,,,PA,,,yes,yes,yes,expected-loss control with finite-sample guarantee
+DB383,include,,conformal risk control,statistical certificate,,,,,,PP,,,no,yes,yes,anytime-valid risk control (optional stopping remedy)
+DB394,include,,risk certification,statistical certificate,,,,,,PP,,,no,yes,yes,Learn-then-Test certification under stream dependence
+DB452,include,,response-surface design,amplitude,PP,,PP,,,,,PA,no,yes,yes,worst-case pointwise bias bounds given an assumed true-model class; min-max bias design
+DB469,include,,NDE reliability,statistical certificate,,,,,PA,PP,,,no,no,yes,POD point-estimate (hit/miss) demonstration design
+DB508,include,,uncertainty quantification,reporting framework,,,,,,,PA,PP,yes,yes,yes,OUQ: certification with an explicit admissible set of assumptions and optimal (sharp) bounds over it
+DB509,include,,uncertainty quantification,reporting framework,,,,,,,,PA,yes,yes,yes,convex reformulation of OUQ bounds
+DB512,include,,uncertainty quantification,amplitude,,PP,,,,,,PP,yes,yes,yes,OUQ for partially observed Lipschitz functions using McShane extension
+DB543,include,,uncertainty quantification,reporting framework,,,,,,,,PA,yes,partly,yes,Machine Wald: decision-theoretic framing of UQ over admissible sets
+DB544,include,,uncertainty quantification,reporting framework,,,,,,,,PA,yes,partly,yes,OUQ applied to model certification and validation
+DB546,additional report,F2,uncertainty quantification,,,,,,,,,,yes,partly,yes,second record of DB543
+DB547,additional report,F2,uncertainty quantification,,,,,,,,,,no,partly,yes,preprint of DB543
+DB548,include,,uncertainty quantification,sensitivity,,,,PA,,,PA,,yes,yes,yes,brittleness of Bayesian conclusions under small model-class perturbations
+DB552,include,,Bayesian optimisation,sensitivity,,,,,,,PP,,yes,yes,yes,accounting for imprecise GP hyperparameters in BO bounds
+DB564,include,,environmental sampling (hot spots),detection,,,,,PP,,,,no,no,yes,probability of detecting a hot spot with grid sampling (ELIPGRID); Monte Carlo validation
+OM09,include,,conformal risk control,statistical certificate,,,,,,PA,,,yes,yes,yes,risk-controlling prediction sets
+OM10,include,,conformal risk control,statistical certificate,,,,,,PA,,,yes,yes,yes,Learn-then-Test: multiple testing (FWER) for risk control
+OM14,include,,GP regression,sensitivity,,,,,,,PP,,yes,yes,yes,rigorous GP uncertainty bounds; graceful degradation under hyperparameter misspecification
+OM15,include,,GP bandits,sensitivity,,,,,,,PP,,no,yes,yes,regret under misspecified function class
+OM16,include,,GP regression,sensitivity,,,,,,,PP,,no,yes,yes,convergence under misspecified likelihood and smoothness
+OM17,include,,kernel methods,amplitude,PP,,,,,,,,no,yes,yes,posterior standard deviation equals a worst-case error in an RKHS
+OM20,include,,sequential inference,statistical certificate,,,,,,PE,,,yes,yes,yes,time-uniform confidence sequences valid under optional stopping
+OM21,include,,parameter reduction / UQ,amplitude,PE,,PP,,,,,,yes,yes,yes,Lipschitz matrix: anisotropic Lipschitz class; worst case when data are zero; minimax design = covering in the L-metric
