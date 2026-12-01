@@ -36,3 +36,4 @@ Rejected hypotheses are kept here, not deleted. Each entry states the hypothesis
 | [NR-029](NR-029.md) | A richer structural library is not a better basis for discovery | see entry |
 | [NR-030](NR-030.md) | A fitted meta-law with standard intervals does not reliably predict and quantify withheld laws | see entry |
 | [NR-031](NR-031.md) | Forward BIC does not reliably identify a meta-law and its coefficients, even with the truth in the dictionary | see entry |
+| [NR-032](NR-032.md) | A scree-ratio rank and PCA projection do not reliably reveal the latent structure of a law family | see entry |
