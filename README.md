@@ -61,25 +61,29 @@ negative_results/    Rejected hypotheses, with reasons and evidence
 papers/              Drafts of Papers I–III
 publications/        Website-ready versions with status banners
 quarantine/          Historical material not yet reproduced (untrusted)
+synthesis/           Programme-wide audit, stage table and synthesis report
+tools/               Notebook builder, D-012 check template, programme audit
 ```
 
 Start with [`docs/charter/01_Research_Foundation.md`](docs/charter/01_Research_Foundation.md).
 
-**Research notebooks (open in Colab):** [`research-notebooks/`](research-notebooks/) — MCI-001 to MCI-004, each a complete research document with derivations, code, figures, audit and conclusions.
+**Research notebooks (open in Colab):** [`research-notebooks/`](research-notebooks/) — MCI-001 to MCI-050, each a complete research document with derivations, code, figures, audit and conclusions.
+
+**Programme audit and synthesis (2026-12-01):** [`synthesis/MCI_Programme_Audit_and_Synthesis_Report.md`](synthesis/MCI_Programme_Audit_and_Synthesis_Report.md) · stage table [`synthesis/stage_table.md`](synthesis/stage_table.md) · machine-readable audit [`synthesis/programme_audit.json`](synthesis/programme_audit.json).
 
 ## Research programme
 
 | Paper | Working title | Status |
 |---|---|---|
-| I | Mathematical Foundations of Controlled Ignorance: Bounding Undetected Mechanisms under Limited Observations | Planned (Phase III) |
-| II | Risk-Aware Adaptive Scientific Discovery: Optimal Experimental Strategies for Reducing Epistemic Ignorance | Planned (Phase IV) |
-| III | Autonomous Scientific Discovery through Adaptive Epistemic Expansion and Risk-Aware Hypothesis Generation | Planned (Phase V; gated on Paper I) |
+| I | Mathematical Foundations of Controlled Ignorance: Bounding Undetected Mechanisms under Limited Observations | Working draft v0.1 ([`papers/paper-I/draft.md`](papers/paper-I/draft.md)) |
+| II | Risk-Aware Adaptive Scientific Discovery: Optimal Experimental Strategies for Reducing Epistemic Ignorance | Working draft v0.1 ([`papers/paper-II/draft.md`](papers/paper-II/draft.md)) |
+| III | Autonomous Scientific Discovery through Adaptive Epistemic Expansion and Risk-Aware Hypothesis Generation | Working draft v0.1, position paper with negative results ([`papers/paper-III/draft.md`](papers/paper-III/draft.md)) |
 
 Current phase: **Phase I — Philosophical Foundation.** Next: Phase II — systematic literature review and formalization of the first problem (P0).
 
 ## Reproducibility
 
-Each experiment lives in `experiments/EXP-NNN/` with a configuration file, fixed random seeds, a locked environment and unedited raw results. Exact reproduction and independent replication are reported separately. **No experiments have been executed yet.**
+Each experiment lives in `experiments/EXP-NNN/` or in a research notebook with fixed random seeds. All 50 stage notebooks have been re-executed and audited (40 exact, 8 within floating-point tolerance, 2 with documented environment effects; see the programme report). Exact reproduction and independent replication are reported separately: **no result has yet been independently replicated.**
 
 ## Citation
 
