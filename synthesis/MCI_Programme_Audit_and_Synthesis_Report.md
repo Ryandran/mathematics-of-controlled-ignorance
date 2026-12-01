@@ -203,7 +203,7 @@ Statuses follow the claim registry (AV = Analytically Verified, CT = Computation
 
 **II-2. Randomisation and coverage can be reconciled.**
 - **Stratified sampling.** It never exceeds the IID bound for any target, and it beats IID on contiguous ones (CLAIM-124).
-- **Price of safety.** At B = 16, out-of-class safety costs 0.5 pp in-class while removing up to 28 pp of exposure (CLAIM-125). The trade-off grows with budget (CLAIM-126, NR-043).
+- **Price of safety.** At B = 16, out-of-class safety costs 0.5 pp in-class while removing up to 28.5 pp of exposure (CLAIM-125). The trade-off grows with budget (CLAIM-126, NR-043).
 - **IID fill distance.** It loses a factor log n, whereas jitter stays within 2 (CLAIM-132).
 - **Labels are not covering.** "Space-filling" labels must be checked: scrambled Sobol nets cover like jitter, while Halton and Latin hypercube do not (CLAIM-135, NR-046).
 

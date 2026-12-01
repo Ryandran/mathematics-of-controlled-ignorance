@@ -148,7 +148,7 @@ Reducing ignorance means making the class of mechanisms consistent with the obse
 ## 7. Objectives that decide something
 - **Separability.** A five-loss scalar objective over (model degree, search budget) — fit, complexity, miss risk, cost and extrapolation — is *exactly separable*. For 20,000 of 20,000 weight vectors, the joint optimum equals the two separate optima (CLAIM-145; NR-050).
 - **Normalisations.** Rescaling one loss by a factor 10 changes the decision for 19–79% of weight vectors, while the Pareto set never changes (CLAIM-147).
-- **Extrapolation.** The extrapolation term is not estimable from in-range data. AIC, BIC and cross-validation have 2.5× the oracle's median extrapolation error, and a fixed conservative rule beats them (CLAIM-146).
+- **Extrapolation.** The extrapolation term is not estimable from in-range data. AIC, BIC and cross-validation have 2.5–2.8× the oracle's median extrapolation error, and a fixed conservative rule beats them (CLAIM-146).
 - **Coupling.** A genuinely coupled formulation shares observations between detection, amplitude certification and cost (MCI-049).
   - *Known σ:* with L = 2, σ = 0.1 and α = γ = 0.05, the cheapest design for a no-alarm bound below τ = 0.30 is 8 sites × 10 replicates (80 observations).
   - *Unknown σ:* studentised quantiles are required, and they raise the minimum cost by 1.5% (τ = 0.15) to 33% (τ = 0.5) (CLAIM-151, CLAIM-156).
