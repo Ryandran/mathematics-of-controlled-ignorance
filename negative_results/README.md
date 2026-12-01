@@ -41,3 +41,4 @@ Rejected hypotheses are kept here, not deleted. Each entry states the hypothesis
 | [NR-034](NR-034.md) | Local equilibrium fingerprints do not identify nonlinear laws, and their measurement must be designed for the decision | see entry |
 | [NR-035](NR-035.md) | Refined exact invariants do not by themselves give a reliable structural-equivalence test for noisy laws | see entry |
 | [NR-036](NR-036.md) | Canonical keys do not compress a law library by ~99% without loss or merging | see entry |
+| [NR-037](NR-037.md) | A time-scale-invariant key does not recognise structural classes robustly under noise | see entry |
