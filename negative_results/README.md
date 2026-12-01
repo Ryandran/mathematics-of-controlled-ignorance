@@ -49,3 +49,4 @@ Rejected hypotheses are kept here, not deleted. Each entry states the hypothesis
 | [NR-042](NR-042.md) | Adaptivity is not generally useless without a reliable clue | see entry |
 | [NR-043](NR-043.md) | The in-class gain of an LP "robust" mix is not always small | see entry |
 | [NR-044](NR-044.md) | Certifying the worst-case miss does not require a multiplicity adjustment | see entry |
+| [NR-045](NR-045.md) | Maximum-targeted adaptive sampling does not improve the worst-case amplitude certificate | see entry |
