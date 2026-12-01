@@ -5,7 +5,7 @@
 - **Full research notebook with extended experiments:** `research-notebooks/MCI-030_Universal_Invariants.ipynb`
 
 ## 1. Exact re-execution
-Re-run with Python 3.13.18 and NumPy 2.5.3, seed 30. The retrieval table (the main result) reproduces exactly. Other differences: invariant errors at machine precision (e.g. 1.30e-12 vs 9.69e-13), the last digit of one value, and NumPy now printing the real eigenvalues of a real matrix as `-1.+0.j`. **Equal within tolerance, not bit-exact.**
+Re-run with Python 3.13.18 and NumPy 2.5.3, seed 30. The retrieval table (the main result) reproduces exactly. Other differences: invariant errors at machine precision (e.g. 1.30e-12 vs 9.69e-13), the last digit of one value, and NumPy now printing the real eigenvalues of a real matrix as `-1.+0.j`. **Not bit-exact, and not equal within the D-012 numerical tolerance** (atol 1e-12, rtol 1e-6): the differing values are themselves round-off errors (1e-15 to 1e-11) and a display change; no result-level value differs.
 
 ## 2. Strengths
 - "Universal" is defined as invariance within a specified group, not across all laws.

@@ -271,7 +271,7 @@ interp("CE", I),
 M(r"""
 ## 8. Scientific audit and limitations
 
-**Reproduction.** An independent re-run of the original file (Python 3.13.18, NumPy 2.5.3, Matplotlib 3.11.2; original 3.13.5, 2.3.5, 3.10.8) reproduced the retrieval table exactly. Differences: machine-precision invariant errors (e.g. 1.30e-12 vs 9.69e-13), the last digit of one value, and NumPy now printing real eigenvalues of a real matrix with a zero imaginary part (`-1.+0.j`). Equal within tolerance, not bit-exact. Part A reproduces it here.
+**Reproduction.** An independent re-run of the original file (Python 3.13.18, NumPy 2.5.3, Matplotlib 3.11.2; original 3.13.5, 2.3.5, 3.10.8) reproduced the retrieval table exactly. Differences: machine-precision invariant errors (e.g. 1.30e-12 vs 9.69e-13), the last digit of one value, and NumPy now printing real eigenvalues of a real matrix with a zero imaginary part (`-1.+0.j`). The automated D-012 comparison (atol 1e-12, rtol 1e-6) therefore reports **not** equal within tolerance: the differing numbers are themselves round-off errors of size 1e-15 to 1e-11, whose relative variation exceeds 1e-6, and the eigenvalue display changed. No result-level value differs. Part A reproduces it here.
 
 **Strengths of the original.**
 - Correct, clearly scoped statements: "universal" means invariant within a specified group.
