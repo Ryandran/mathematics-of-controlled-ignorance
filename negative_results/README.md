@@ -30,3 +30,4 @@ Rejected hypotheses are kept here, not deleted. Each entry states the hypothesis
 | [NR-023](NR-023.md) | More KL divergence does not mean closer to knowability | see entry |
 | [NR-024](NR-024.md) | A systematic grid is not generally a better discovery design than random sampling | see entry |
 | [NR-025](NR-025.md) | Variance retained does not measure how much scientifically relevant information is kept | see entry |
+| [NR-026](NR-026.md) | A static exploration share from first-order conditions is not the right allocation rule | see entry |
