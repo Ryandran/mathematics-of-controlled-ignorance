@@ -8,6 +8,13 @@ for fn in sorted(D.glob("ta_decisions_0*.txt")):
     for l in open(fn):
         n,c,w=l.rstrip("\n").split(":",2); dec[int(n)]=c
 sought=json.load(open(D/"sought.json")); ret={r["sid"]:r["retrieved"] for r in csv.DictReader(open(D/"retrieval_log.csv"))}
+# Scopus (second database, run by the researcher on 2 Dec 2026)
+SC=(D/"scopus_dedup_log.json").exists()
+if SC:
+    sdd=json.load(open(D/"scopus_dedup_log.json"))
+    sdec={r["sno"]:r["ta_decision"] for r in csv.DictReader(open(D/"scopus_screening_log.csv"))}
+    for r in csv.DictReader(open(D/"scopus_retrieval_log.csv")):
+        ret[r["sid"]]=r["retrieved"]; sought.append({"sid":r["sid"],"rid":r["rid"],"title":r["title"],"year":r["year"],"source":"database"})
 cod={r["sid"]:r for r in csv.DictReader(open(D/"fulltext_coding.csv"))}
 db=[s for s in sought if s["source"]=="database"]; om=[s for s in sought if s["source"]!="database"]
 def ft(group):
@@ -16,9 +23,12 @@ def ft(group):
     add=sum(1 for s in a if cod[s["sid"]]["decision"]=="additional report")
     inc=sum(1 for s in a if cod[s["sid"]]["decision"]=="include")
     return {"sought":len(group),"not_retrieved":len(group)-len(a),"assessed":len(a),"excluded":dict(exc),"additional_reports":add,"studies_included":inc}
-c={"identified_database":sum(x["n_downloaded"] for x in log),"duplicates_removed":dd["duplicates_removed"],
-   "screened":len(dec),"ta_excluded":dict(sorted(collections.Counter(v for v in dec.values() if v!="INC").items())),
+allta=list(dec.values())+(list(sdec.values()) if SC else [])
+c={"identified_openalex":sum(x["n_downloaded"] for x in log),"identified_scopus":sdd["identified_total"] if SC else 0,
+   "duplicates_removed":dd["duplicates_removed"]+((sdd["duplicates_within_scopus"]+sum(sdd["duplicates_of_openalex"].values())) if SC else 0),
+   "screened":len(allta),"ta_excluded":dict(sorted(collections.Counter(v for v in allta if v!="INC").items())),
    "db":ft(db),"other_methods":{"identified":len(om),**ft(om)}}
+c["identified_database"]=c["identified_openalex"]+c["identified_scopus"]
 c["studies_included_total"]=c["db"]["studies_included"]+c["other_methods"]["studies_included"]
 c["reports_of_included_total"]=c["studies_included_total"]+c["db"]["additional_reports"]+c["other_methods"]["additional_reports"]
 # invariants
@@ -46,8 +56,8 @@ def arr(x1,y1,x2,y2): ax.annotate("",xy=(x2,y2),xytext=(x1,y1),arrowprops=dict(a
 ex=c["ta_excluded"]; d=c["db"]; o=c["other_methods"]
 ax.text(2.6,9.75,"Identification of studies via databases",ha="center",fontsize=10,weight="bold")
 ax.text(8.9,9.75,"Identification via other methods",ha="center",fontsize=10,weight="bold")
-box(0.2,8.3,4.6,1.2,f"Records identified from OpenAlex\n(13 strands, S01–S13): n = {c['identified_database']}\nRegisters: not searched")
-box(5.4,8.3,2.0,1.2,f"Removed before screening:\nduplicates n = {c['duplicates_removed']}")
+box(0.2,8.3,4.6,1.2,f"Records identified from databases: n = {c['identified_database']}\nOpenAlex (S01–S13) n = {c['identified_openalex']}\nScopus (S01–S13) n = {c['identified_scopus']}\nRegisters: not searched")
+box(5.4,8.3,2.0,1.2,f"Removed before screening:\nduplicates n = {c['duplicates_removed']}\n(within databases and\nScopus ∩ OpenAlex)")
 box(7.9,8.3,2.9,1.2,f"Records identified from:\nknown-item seeds n = {sum(1 for s in om if 'seed' in s.get('route',''))}\nweb search / citation\nchasing n = {sum(1 for s in om if 'web' in s.get('route',''))}")
 box(0.2,6.6,4.6,1.0,f"Records screened (title/abstract)\nn = {c['screened']}")
 box(5.4,6.2,2.0,1.8,"Records excluded\nn = %d\n"%ta_exc+"\n".join(f"{k}: {v}" for k,v in ex.items()),fc="#f6f6f6")

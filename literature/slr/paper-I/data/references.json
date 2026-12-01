@@ -248,5 +248,45 @@
   "sid": "OM25",
   "status": "cited, not retrieved",
   "ref": "Savinskii, I. D. (1965). Probability Tables for Locating Elliptical Underground Masses with a Rectangular Grid. Springer eBooks. https://doi.org/10.1007/978-1-4684-9027-5"
+ },
+ {
+  "sid": "SC003",
+  "status": "included",
+  "ref": "DeVore, R., Petrova, G., & Wojtaszczyk, P. (2017). Data assimilation and sampling in Banach spaces. CALCOLO. https://doi.org/10.1007/s10092-017-0216-5"
+ },
+ {
+  "sid": "SC038",
+  "status": "included",
+  "ref": "Cohen, A., Dahmen, W., DeVore, R., Fadili, J., Mula, O., & Nichols, J. (2020). Optimal reduced model algorithms for data-based state estimation. SIAM Journal on Numerical Analysis. https://doi.org/10.1137/19m1255185",
+  "note": "metadata corrected manually"
+ },
+ {
+  "sid": "SC094",
+  "status": "included",
+  "ref": "de Montbrun, \u00c9., & Gerchinovitz, S. (2024). Certified multifidelity zeroth-order optimization. SIAM/ASA Journal on Uncertainty Quantification. https://doi.org/10.1137/23m1591086",
+  "note": "metadata corrected manually"
+ },
+ {
+  "sid": "SC155",
+  "status": "included",
+  "ref": "Sergeyev, Y. D., & Kvasov, D. E. (2006). Global Search Based on Efficient Diagonal Partitions and a Set of Lipschitz Constants. SIAM Journal on Optimization. https://doi.org/10.1137/040621132"
+ },
+ {
+  "sid": "SC233",
+  "status": "included",
+  "ref": "Owhadi, H., Scovel, C., & Sullivan, T. J. (2015). Brittleness of Bayesian inference under finite information in a continuous world. Electronic Journal of Statistics. https://doi.org/10.1214/15-ejs989",
+  "note": "metadata corrected manually"
+ },
+ {
+  "sid": "SC249",
+  "status": "included",
+  "ref": "Owhadi, H., Scovel, C., & Sullivan, T. J. (2015). On the brittleness of Bayesian inference. SIAM Review. https://doi.org/10.1137/130938633",
+  "note": "metadata corrected manually"
+ },
+ {
+  "sid": "SC258",
+  "status": "included",
+  "ref": "Wang, W., Tuo, R., & Wu, C. F. J. (2020). On prediction properties of kriging: Uniform error bounds and robustness. Journal of the American Statistical Association. https://doi.org/10.1080/01621459.2019.1598868",
+  "note": "metadata corrected manually"
  }
 ]

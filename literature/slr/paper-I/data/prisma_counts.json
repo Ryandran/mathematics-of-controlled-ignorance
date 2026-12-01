@@ -1,24 +1,25 @@
 {
- "identified_database": 573,
- "duplicates_removed": 7,
- "screened": 566,
+ "identified_openalex": 573,
+ "identified_scopus": 265,
+ "duplicates_removed": 191,
+ "screened": 647,
  "ta_excluded": {
-  "E1": 209,
-  "E2": 102,
+  "E1": 233,
+  "E2": 114,
   "E3": 12,
-  "E4": 50,
-  "E5": 2,
-  "E6": 99
+  "E4": 51,
+  "E5": 3,
+  "E6": 130
  },
  "db": {
-  "sought": 92,
-  "not_retrieved": 54,
-  "assessed": 38,
+  "sought": 104,
+  "not_retrieved": 59,
+  "assessed": 45,
   "excluded": {
    "F1": 2
   },
   "additional_reports": 4,
-  "studies_included": 32
+  "studies_included": 39
  },
  "other_methods": {
   "identified": 25,
@@ -29,8 +30,9 @@
   "additional_reports": 0,
   "studies_included": 8
  },
- "studies_included_total": 40,
- "reports_of_included_total": 44,
+ "identified_database": 838,
+ "studies_included_total": 47,
+ "reports_of_included_total": 51,
  "invariants": {
   "I1 identified - removed = screened": true,
   "I2 screened - excluded(T/A) = sought (database)": true,

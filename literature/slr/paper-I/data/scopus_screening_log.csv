@@ -1,0 +1,82 @@
+sno,eid,strands,year,title,doi,ta_decision,reason,basis
+SC002,2-s2.0-84862270114,S01,2012,Analysis of direct searches for discontinuous functions,10.1007/s10107-010-0429-8,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC003,2-s2.0-85010800506,S01,2017,Data assimilation and sampling in Banach spaces,10.1007/s10092-017-0216-5,INC,data assimilation and sampling in Banach spaces (worst-case recovery over model class),title+abstract
+SC006,2-s2.0-85040539952,S01,2018,Optimal recovery of multivariate functions restricted by second-order differential operator,10.1142/s0219530517500166,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC007,2-s2.0-85144577335,S01,2023,A sharp upper bound for sampling numbers in L2                   ,10.1016/j.acha.2022.12.001,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC009,2-s2.0-84929377218,S01,2015,Breaking the curse of dimensionality,10.4064/dm505-0-1,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC011,2-s2.0-14044265026,S01,2005,Information-based nonlinear approximation: An average case setting,10.1016/j.jco.2004.11.001,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC013,2-s2.0-105048072028,S01,2026,The curse of dimensionality for integration of infinitely differentiable functions,10.1016/j.jco.2026.102074,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC014,2-s2.0-105046038808,S01,2026,Approximation in Hilbert spaces of the Gaussian and related analytic kernels,10.1093/imanum/draf050,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC015,2-s2.0-85092761997,S01,2021,Tractability for Volterra problems of the second kind with convolution kernels,10.1016/j.jco.2020.101525,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC018,2-s2.0-45049087537,S01,2008,Linear information versus function evaluations for L2-approximation,10.1016/j.jat.2008.02.003,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC019,2-s2.0-85034824112,S01,2018,Multivariate approximation for analytic functions with Gaussian kernels,10.1016/j.jco.2017.11.001,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC022,2-s2.0-84976873363,S01,2016,Convergence analysis of the generalized empirical interpolation method,10.1137/140978843,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC023,2-s2.0-78049465362,S01,2010,Optimal recovery of isotropic classes of twice-differentiable multivariate functions,10.1016/j.jco.2010.07.004,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC031,2-s2.0-105035353993,S01,2025,Upper Bounds on Averaged Sampling Numbers for General Model Classes,10.1109/sampta64769.2025.11133520,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC034,2-s2.0-84877077948,S01,2013,Discontinuous information in the worst case and randomized settings,10.1002/mana.201100128,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC038,2-s2.0-85098004718,S01,2020,Optimal reduced model algorithms for data-based state estimation,10.1137/19m1255185,INC,optimal reduced-model algorithms for state estimation (worst-case),title+abstract
+SC042,2-s2.0-85166944883,S01,2023,Sampling numbers of smoothness classes via ℓ1-minimization,10.1016/j.jco.2023.101786,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC045,2-s2.0-0036889266,S01,2002,Topological complexity of zero finding with algebraic operations,10.1006/jcom.2002.0648,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC047,2-s2.0-21444443163,S01,1996,On the quality of algorithms based on spline interpolation,10.1007/bf02207693,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC049,2-s2.0-85104107411,S01,2021,Function values are enough for L2-approximation: Part II,10.1016/j.jco.2021.101569,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC050,2-s2.0-0032168620,S01,1998,"Comparison of supercritical fluid extraction (SFE), Soxhlet and shaking methods for pendimethalin extraction from soils: Effect of soil properties and water content",10.1016/s0169-7722(98)00089-8,E1,off-topic,title+abstract
+SC052,2-s2.0-84911007856,S01,2014,Greedy sparse linear approximations of functionals from nodal data,10.1007/s11075-013-9806-8,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC053,2-s2.0-85186271731,S01,2023,Essentially Non-oscillatory Schemes Using the Entropy Rate Criterion,10.1007/978-3-031-40860-1_23,E1,off-topic,title+abstract
+SC059,2-s2.0-85086604938,S01,2020,"Dispersive SPE, an alternative to traditional SPE for extraction of 43 doping peptides from equine urine prior to LC–MS screening",10.1007/s11419-020-00524-z,E1,off-topic,title+abstract
+SC065,2-s2.0-85200690659,S01,2024,Infinite-Variate L2-Approximation with Nested Subspace Sampling,10.1007/978-3-031-59762-6_16,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC069,2-s2.0-105052929968,S02,2026,Algorithms for the mixed planar-network single-machine makespan scheduling-location problem,10.1080/0305215x.2026.2724273,E1,off-topic,title+abstract
+SC070,2-s2.0-105026042125,S02,2010,Deterministic Global Optimization,10.1002/9780470400531.eorms1008,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC071,2-s2.0-85125894142,S02,2022,Modified Lipschitz Optimization and its Application to Maximum Power Point Tracking Control for Photovoltaic Systems,10.1002/tee.23571,E2,application of a standard method,title+abstract
+SC074,2-s2.0-85203620651,S02,2025,Globally convergent path-aware optimization with mobile robots,10.1016/j.nahs.2024.101546,E2,application of a standard method,title+abstract
+SC076,2-s2.0-85218211130,S02,2025,A Globalization of L-BFGS and the Barzilai–Borwein Method for Nonconvex Unconstrained Optimization,10.1007/s10957-024-02565-5,E1,off-topic,title+abstract
+SC079,2-s2.0-105040519704,S02,2026,Complexity guarantees of a class of three-term conjugate gradient algorithms for large-scale non-convex problems and applications,10.1016/j.cam.2026.117824,E1,off-topic,title+abstract
+SC080,2-s2.0-105050753212,S02,2026,Deterministic Passivity Enforcement of High-Frequency White-Box Transformer Models via Convex Optimization,10.1109/tpwrd.2026.3734811,E1,off-topic,title+abstract
+SC083,2-s2.0-85219138999,S02,2025,Convergence of Three-Block ADMM for Weakly Convex Optimization Problems,10.1137/24m1684669,E1,off-topic,title+abstract
+SC085,2-s2.0-85099256183,S02,2020,Safety and Robustness for Deep Learning with Provable Guarantees,10.1145/3324884.3418901,E5,certificate in a different sense (NN robustness),title+abstract
+SC086,2-s2.0-85217439600,S02,2025,An inexact ADMM for separable nonconvex and nonsmooth optimization,10.1007/s10589-024-00643-y,E1,off-topic,title+abstract
+SC087,2-s2.0-85072585785,S02,2019,A Lipschitz Optimization-Based MPPT Algorithm for Photovoltaic System under Partial Shading Condition,10.1109/access.2019.2939095,E2,application of a standard method,title+abstract
+SC088,2-s2.0-105018485049,S02,2025,Stochastic Bregman Proximal Gradient Method Revisited: Kernel Conditioning and Painless Variance Reduction,10.1007/s10107-025-02285-2,E1,off-topic,title+abstract
+SC089,2-s2.0-105040153513,S02,2026,Smooth Optimization Using Global and Local Low-Rank Regularizers,10.1137/25m175891x,E1,off-topic,title+abstract
+SC091,2-s2.0-105008784799,S02,2025,Discretization algorithms for generalized semi-infinite programs with coupling equality constraints under local solution stability,10.1007/s10898-025-01515-3,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC093,2-s2.0-56449109019,S02,2009,A new family of conjugate gradient methods,10.1016/j.cam.2008.05.012,E1,off-topic,title+abstract
+SC094,2-s2.0-85206072039,S02,2024,Certified Multifidelity Zeroth-Order Optimization,10.1137/23m1591086,INC,certified zeroth-order optimisation,title+abstract
+SC095,2-s2.0-34247495551,S02,2007,Convergence of Liu-Storey conjugate gradient method,10.1016/j.ejor.2006.09.066,E1,off-topic,title+abstract
+SC097,2-s2.0-0005749011,S02|S06,1995,A one-dimensional deterministic global minimization algorithm,,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC098,2-s2.0-105013185635,S02,2026,Improved global performance guarantees of second-order methods in convex minimization,10.1007/s10208-025-09726-6,E1,off-topic,title+abstract
+SC100,2-s2.0-84861323748,S02,2011,Weighted sum-rate maximization for MISO downlink cellular networks via branch and bound,10.1109/acssc.2011.6190283,E2,application of a standard method,title+abstract
+SC103,2-s2.0-85103956676,S02,2021,Cluster-based distributed augmented Lagrangian algorithm for a class of constrained convex optimization problems,10.1016/j.automatica.2021.109608,E1,off-topic,title+abstract
+SC110,2-s2.0-85056840231,S02,2018,Improved Robust Predictive Control for Lur'e Systems Using Set-based Learning,10.1016/j.ifacol.2018.11.042,E2,application of a standard method,title+abstract
+SC116,2-s2.0-34548594037,S03,2007,Constrained minimax optimization of continuous search efforts for the detection of a stationary target,10.1002/nav.20229,INC,minimax search effort for a stationary target,title+abstract
+SC117,2-s2.0-0035767632,S03,2001,Distribution of continuous search effort for the detection of a target with optimal moving strategy,10.1117/12.492754,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC126,2-s2.0-105052053007,S04,2026,Evidence-Carrying Mission Admission Contracts for Natural-Language UAV Task Submission,10.3390/drones10090708,E1,off-topic,title+abstract
+SC129,2-s2.0-0029188911,S05,1995,Using testability measures for dependability assessment,10.1145/225014.225020,INC,testability measures to bound undetected-fault probability,title+abstract
+SC133,2-s2.0-85086346143,S05,2020,A risk-based detection survey for the predatory mirid Macrolophus pygmaeus in New Zealand,10.1017/s0007485319000749,INC,risk-based survey design to demonstrate absence,title+abstract
+SC140,2-s2.0-85185911215,S06,2023,The noise level in linear regression with dependent data,,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC143,2-s2.0-29144433265,S06,2005,Monotonicity preserving approximation of multivariate scattered data,10.1007/s10543-005-0028-x,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC144,2-s2.0-85193540259,S06,2024,Improving Adaptive Online Learning Using Refined Discretization,,E1,off-topic,title+abstract
+SC146,2-s2.0-85104616751,S06,2021,Single-Index Models in the High Signal Regime,10.1109/tit.2021.3075142,E1,off-topic,title+abstract
+SC147,2-s2.0-85131560270,S06,2022,Subgradient methods for non-smooth optimization problems with some relaxation of sharp minimum; [Субградиентные методы для задач негладкой оптимизации с некоторой релаксацией условия острого минимума],10.20537/2076-7633-2022-14-2-473-495,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC149,2-s2.0-85107609939,S06,2020,On the line-search gradient methods for stochastic optimization,10.1016/j.ifacol.2020.12.2284,E1,off-topic,title+abstract
+SC150,2-s2.0-27944475987,S06,2005,Extension of the graphical technique for estimation of particle size distribution parameters for the consistent intercomparison of diverse sets of multiwavelength lidar derived optical coefficients,10.1364/ao.44.006462,E1,off-topic,title+abstract
+SC151,2-s2.0-85039750478,S06,2018,Nonlinear observer-based recurrent wavelet neuro-controller in disturbance rejection control of flexible structures,10.1016/j.engappai.2017.12.009,E1,off-topic,title+abstract
+SC154,2-s2.0-85018323852,S06,2017,Seals and shipping: quantifying population risk and individual exposure to vessel noise,10.1111/1365-2664.12911,E1,off-topic,title+abstract
+SC155,2-s2.0-33747182156,S06,2006,Global search based on efficient diagonal partitions and a set of Lipschitz constants,10.1137/040621132,INC,optimisation with a set of Lipschitz constants (unknown L),title+abstract
+SC157,2-s2.0-85175010027,S06,2005,Algorithms and Complexity for Continuous Problems 2004,,E4,not a scholarly work / proceedings volume,title+abstract
+SC165,2-s2.0-105057215686,S07,2026,Calibration and Selective-Risk Reliability of Tabular Models under Controlled Feature Shift,10.1109/ubmk71847.2026.11745209,E2,application of a standard method,title+abstract
+SC177,2-s2.0-85046164131,S08,2017,Robust time-sub-optimal control of the saturated double integrator applied to attitude stabilization,10.1109/cdc.2017.8264472,E1,off-topic,title+abstract
+SC181,2-s2.0-0031343581,S08,1997,Identification in the presence of classes of unmodeled dynamics and noise,10.1109/9.650013,INC,identification with classes of unmodeled dynamics and noise,title+abstract
+SC184,2-s2.0-0030733727,S08,1997,Persistent identification of time-varying systems,10.1109/9.553688,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC190,2-s2.0-0034853949,S08,2001,Worst-case identification of Hammerstein models based on ℓ∞ gain,,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC204,2-s2.0-85098706533,S09,2021,A method of predicting visual detectability of low-velocity impact damage in composite structures based on logistic regression model,10.1016/j.cja.2020.10.006,E2,application of a standard method,title+abstract
+SC210,2-s2.0-84906238354,S09,2013,It takes more than a statistician to do POD,,E2,application of a standard method,title+abstract
+SC214,2-s2.0-105020177659,S10,2026,What Are the Odds? Improving Statistical Model Checking of Markov Decision Processes,10.1007/978-3-032-05792-1_11,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC218,2-s2.0-85183469737,S10,2023,Rigorous Evaluation of Computer Processors with Statistical Model Checking,10.1145/3613424.3623785,E2,application of a standard method,title+abstract
+SC221,2-s2.0-84859340976,S10,2012,Coupling and importance sampling for statistical model checking,10.1007/978-3-642-28756-5_23,E6,theory/algorithm not bearing on K1-K8,title+abstract
+SC224,2-s2.0-85099436162,S11,2021,A non-probabilistic information-gap approach to rock tunnel reliability assessment under severe uncertainty,10.1016/j.compgeo.2020.103940,E2,application of a standard method,title+abstract
+SC231,2-s2.0-85139781606,S11,2022,Uncertainty Quantification of Material Properties in Ballistic Impact of Magnesium Alloys,10.3390/ma15196961,E2,application of a standard method,title+abstract
+SC233,2-s2.0-84922930020,S11,2015,Brittleness of bayesian inference under finite information in a continuous world,10.1214/15-ejs989,INC,brittleness of Bayesian inference under finite information,title+abstract
+SC240,2-s2.0-105031161241,S11,2026,Certification of Dynamical System Models using End-to-EnDistributionally-Robust Uncertainty Quantification,10.2514/6.2026-2022,INC,certification of dynamical-system models via distributionally robust UQ,title+abstract
+SC249,2-s2.0-84947902805,S11,2015,On the brittleness of Bayesian inference,10.1137/130938633,INC,brittleness of Bayesian inference (SIAM Review),title+abstract
+SC251,2-s2.0-84973169038,S11,2017,Method for the quantification of rupture probability in soft collagenous tissues,10.1002/cnm.2781,E2,application of a standard method,title+abstract
+SC256,2-s2.0-85163191569,S12,2022,Learning Two-Player Mixture Markov Games: Kernel Function Approximation and Correlated Equilibrium,,E1,off-topic,title+abstract
+SC258,2-s2.0-85066882345,S12,2020,On Prediction Properties of Kriging: Uniform Error Bounds and Robustness,10.1080/01621459.2019.1598868,INC,uniform error bounds and robustness of kriging,title+abstract

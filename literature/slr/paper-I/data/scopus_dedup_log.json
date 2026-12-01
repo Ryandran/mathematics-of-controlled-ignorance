@@ -1,0 +1,28 @@
+{
+ "search_date": "2026-12-02",
+ "run_by": "researcher (R2), Scopus Advanced search, TITLE-ABS-KEY, no filters",
+ "per_strand_exported": {
+  "S01": 68,
+  "S02": 44,
+  "S03": 6,
+  "S04": 8,
+  "S05": 8,
+  "S06": 28,
+  "S07": 12,
+  "S08": 22,
+  "S09": 20,
+  "S10": 8,
+  "S11": 34,
+  "S12": 4,
+  "S13": 3
+ },
+ "identified_total": 265,
+ "duplicates_within_scopus": 3,
+ "unique_scopus": 262,
+ "duplicates_of_openalex": {
+  "doi": 157,
+  "title+year": 19,
+  "title": 5
+ },
+ "new_unique": 81
+}

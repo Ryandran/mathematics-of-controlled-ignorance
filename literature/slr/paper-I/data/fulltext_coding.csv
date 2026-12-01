@@ -45,3 +45,10 @@ OM16,include,,GP regression,sensitivity,,,,,,,PP,,no,yes,yes,convergence under m
 OM17,include,,kernel methods,amplitude,PP,,,,,,,,no,yes,yes,posterior standard deviation equals a worst-case error in an RKHS
 OM20,include,,sequential inference,statistical certificate,,,,,,PE,,,yes,yes,yes,time-uniform confidence sequences valid under optional stopping
 OM21,include,,parameter reduction / UQ,amplitude,PE,,PP,,,,,,yes,yes,yes,Lipschitz matrix: anisotropic Lipschitz class; worst case when data are zero; minimax design = covering in the L-metric
+SC003,include,,optimal recovery / data assimilation,amplitude,PP,,,,,,,PA,yes,yes,yes,worst-case optimal recovery over a model class in Banach spaces; sampling (Scopus-only record)
+SC038,include,,optimal recovery / state estimation,amplitude,PP,,,,,,,,yes,yes,yes,optimal (worst-case) reduced-model algorithms for state estimation from data (Scopus-only record)
+SC094,include,,Lipschitz global optimisation,amplitude,PP,PP,,,,,PA,,yes,yes,yes,certified zeroth-order optimisation with data-driven error upper bound; multi-fidelity bias (Scopus-only record)
+SC155,include,,Lipschitz global optimisation,sensitivity,,,PA,,,,PA,,yes,yes,yes,diagonal partitions using a set of possible Lipschitz constants (unknown L) (Scopus-only record)
+SC233,include,,uncertainty quantification,sensitivity,,,,PA,,,PA,,yes,yes,yes,brittleness of Bayesian inference under finite information (Scopus-only record)
+SC249,include,,uncertainty quantification,sensitivity,,,,PA,,,PA,,yes,yes,yes,brittleness of Bayesian inference (Scopus-only record)
+SC258,include,,GP regression / kriging,sensitivity,PP,,,,,,PP,,yes,yes,yes,uniform kriging error bounds incl. misspecified correlation; relation to space-filling designs (Scopus-only record)

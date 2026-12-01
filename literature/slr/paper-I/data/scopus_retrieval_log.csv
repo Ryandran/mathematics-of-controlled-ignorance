@@ -1,0 +1,13 @@
+sid,rid,doi,title,year,retrieved,source_url
+SC003,W2482529536,10.1007/s10092-017-0216-5,Data assimilation and sampling in Banach spaces,2017,yes,https://arxiv.org/pdf/1602.06342
+SC038,W2922161739,10.1137/19m1255185,Optimal reduced model algorithms for data-based state estimation,2020,yes,https://arxiv.org/pdf/1903.07938
+SC094,W4385475821,10.1137/23m1591086,Certified Multifidelity Zeroth-Order Optimization,2024,yes,https://arxiv.org/pdf/2308.00978
+SC116,W1986568072,10.1002/nav.20229,Constrained minimax optimization of continuous search efforts for the detection of a stationary target,2007,no,
+SC129,W2113958783,10.1145/225014.225020,Using testability measures for dependability assessment,1995,no,
+SC133,W2986919162,10.1017/s0007485319000749,A risk-based detection survey for the predatory mirid Macrolophus pygmaeus in New Zealand,2020,no,
+SC155,W1645716667,10.1137/040621132,Global search based on efficient diagonal partitions and a set of Lipschitz constants,2006,yes,https://arxiv.org/pdf/1103.2056
+SC181,W2170530399,10.1109/9.650013,Identification in the presence of classes of unmodeled dynamics and noise,1997,no,
+SC233,W2028263788,10.1214/15-ejs989,Brittleness of bayesian inference under finite information in a continuous world,2015,yes,https://arxiv.org/pdf/1304.6772
+SC240,W7126118478,10.2514/6.2026-2022,Certification of Dynamical System Models using End-to-EnDistributionally-Robust Uncertainty Quantification,2026,no,
+SC249,W2107940303,10.1137/130938633,On the brittleness of Bayesian inference,2015,yes,https://arxiv.org/pdf/1308.6306
+SC258,W2818855837,10.1080/01621459.2019.1598868,On Prediction Properties of Kriging: Uniform Error Bounds and Robustness,2020,yes,https://arxiv.org/pdf/1710.06959
