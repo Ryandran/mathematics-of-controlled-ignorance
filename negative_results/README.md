@@ -53,3 +53,5 @@ Rejected hypotheses are kept here, not deleted. Each entry states the hypothesis
 | [NR-046](NR-046.md) | Low discrepancy does not imply poor covering for scrambled Sobol nets | see entry |
 | [NR-047](NR-047.md) | Plug-in regularity does not undercover at small n for smooth noisy functions; it becomes uninformative instead | see entry |
 | [NR-048](NR-048.md) | A gain-per-cost greedy does not repair budgeted design in the worst case | see entry |
+| [NR-049](NR-049.md) | Validation acceptance does not establish correctness for near-library mechanisms | see entry |
+| [NR-050](NR-050.md) | The proposed unified discovery objective makes no joint decision | see entry |
