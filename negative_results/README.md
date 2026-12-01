@@ -34,3 +34,4 @@ Rejected hypotheses are kept here, not deleted. Each entry states the hypothesis
 | [NR-027](NR-027.md) | Ranking projects by individual leverage scores does not build a good research portfolio | see entry |
 | [NR-028](NR-028.md) | Validation-gated (accept/reject) transfer is not a safe way to reuse structure | see entry |
 | [NR-029](NR-029.md) | A richer structural library is not a better basis for discovery | see entry |
+| [NR-030](NR-030.md) | A fitted meta-law with standard intervals does not reliably predict and quantify withheld laws | see entry |
