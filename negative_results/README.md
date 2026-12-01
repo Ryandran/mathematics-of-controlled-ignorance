@@ -57,3 +57,4 @@ Rejected hypotheses are kept here, not deleted. Each entry states the hypothesis
 | [NR-050](NR-050.md) | The proposed unified discovery objective makes no joint decision | see entry |
 | [NR-051](NR-051.md) | MCI-048's screened literature is neither fully accurate nor representative of the prior art the programme uses | see entry |
 | [NR-052](NR-052.md) | An estimated noise level does not inflate the amplitude certificate's undercoverage in the MCI-049 design | see entry |
+| [NR-053](NR-053.md) | MCI-050's preserved negative results do not represent the programme's audit record | see entry |
