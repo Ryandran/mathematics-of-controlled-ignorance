@@ -50,3 +50,6 @@ Rejected hypotheses are kept here, not deleted. Each entry states the hypothesis
 | [NR-043](NR-043.md) | The in-class gain of an LP "robust" mix is not always small | see entry |
 | [NR-044](NR-044.md) | Certifying the worst-case miss does not require a multiplicity adjustment | see entry |
 | [NR-045](NR-045.md) | Maximum-targeted adaptive sampling does not improve the worst-case amplitude certificate | see entry |
+| [NR-046](NR-046.md) | Low discrepancy does not imply poor covering for scrambled Sobol nets | see entry |
+| [NR-047](NR-047.md) | Plug-in regularity does not undercover at small n for smooth noisy functions; it becomes uninformative instead | see entry |
+| [NR-048](NR-048.md) | A gain-per-cost greedy does not repair budgeted design in the worst case | see entry |
